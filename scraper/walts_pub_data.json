@@ -1,0 +1,56 @@
+{
+  "id": 9,
+  "name": "Walt's Pub & Grill",
+  "logo": "../logos/walts.png",
+  "isFeatured": false,
+  "address": "1012 Kalberer Rd, West Lafayette, IN 47906",
+  "phone": "(765) 464-2811",
+  "hours": "11 AM - 10 PM Daily",
+  "specials": [
+    {
+      "id": "walts-1",
+      "days": [
+        "Tuesday"
+      ],
+      "title": "Kids Eat Free",
+      "shortDescription": "Kids eat free with the purchase of an adult entr\u00e9e.",
+      "fullDescription": "Kids eat free with the purchase of an adult entr\u00e9e."
+    },
+    {
+      "id": "walts-2",
+      "days": [
+        "Friday"
+      ],
+      "title": "Weekend Dinner Specials",
+      "shortDescription": "Special dinner menu starting at 5 PM.",
+      "fullDescription": "Friday Dinner Specials Starting at 5pm  | 5 pm - 11 pm"
+    },
+    {
+      "id": "walts-3",
+      "days": [
+        "Saturday"
+      ],
+      "title": "Weekend Dinner Specials",
+      "shortDescription": "Special dinner menu starting at 5 PM.",
+      "fullDescription": "Saturday Dinner Specials Starting at 5pm  | 5 pm - 11 pm"
+    },
+    {
+      "id": "walts-4",
+      "days": [
+        "Sunday"
+      ],
+      "title": "Sunday Brunch",
+      "shortDescription": "Serving brunch every Sunday.",
+      "fullDescription": "Sunday Serving brunch every Sunday  | 10 am - 2 pm"
+    },
+    {
+      "id": "walts-5",
+      "days": [
+        "Wednesday"
+      ],
+      "title": "Wing Wednesday BOGO",
+      "shortDescription": "Buy one regular order of wings, get one on us!",
+      "fullDescription": "Wednesday In-house special Buy one regular order of wings, get one on us! Join us every Wednesday for wing specials  | 11 am - 10 pm"
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Greater Lafayette Restaurant Specials</title>
+  <style>
+    :root {
+      --primary: #c8102e;
+      --secondary: #000000;
+      --card-bg: #ffffff;
+    }
+
+    body { 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      margin: 0; 
+      padding: 20px;
+      position: relative;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    /* Local Aerial Background Image */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; 
+      left: 0;
+      width: 100%; 
+      height: 100%;
+      z-index: -1;
+      background-image: url('images/lafayette_downtown.jpg'); 
+      background-size: cover;
+      background-position: center;
+      opacity: 0.25; 
+    }
+
+    .main-content-overlay {
+      background-color: rgba(255, 255, 255, 0.85);
+      border-radius: 12px;
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto 40px auto;
+      backdrop-filter: blur(2px);
+    }
+
+    header { text-align: center; margin-bottom: 20px; color: var(--secondary); }
+
+    .banner-logo {
+      max-width: 100%;
+      max-height: 140px;
+      height: auto;
+      display: block;
+      margin: 0 auto 10px auto;
+      border-radius: 8px;
+    }
+
+    /* Navigation Link Back to Home */
+    .page-nav {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 25px;
+    }
+
+    .nav-link {
+      padding: 8px 18px;
+      border: 1px solid #ccc;
+      background: #fff;
+      color: #333;
+      text-decoration: none;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 0.9rem;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* Contact Form Container */
+    .contact-card {
+      background: var(--card-bg);
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 25px;
+      max-width: 600px;
+      margin: 0 auto;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .contact-card h2 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      color: #222;
+    }
+
+    .contact-card p.intro-text {
+      margin-top: 0;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group label {
+      font-weight: bold;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+    .optional-tag {
+      font-weight: normal;
+      font-size: 0.8rem;
+      color: #777;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      font-family: inherit;
+      font-size: 0.95rem;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+      width: 100%;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px rgba(200, 16, 46, 0.15);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .submit-btn {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 20px;
+      cursor: pointer;
+      width: 100%;
+      transition: opacity 0.15s;
+    }
+
+    .submit-btn:hover {
+      opacity: 0.9;
+    }
+
+    .form-status {
+      display: none;
+      margin-top: 15px;
+      padding: 12px;
+      border-radius: 6px;
+      background-color: #e8f5e9;
+      color: #1b5e20;
+      border: 1px solid #c8e6c9;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    /* Photo Credit Badge */
+    .photo-credit {
+      position: fixed;
+      bottom: 10px;
+      right: 15px;
+      background: rgba(0, 0, 0, 0.6);
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      z-index: 10;
+    }
+
+    /* Site Footer */
+    .site-footer {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #666;
+    }
+
+    .site-footer p { margin: 0; }
+
+    .site-footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .site-footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <div class="main-content-overlay">
+    <header>
+      <a href="index.html">
+        <img src="images/banner_logo.png" alt="Greater Lafayette Specials" class="banner-logo">
+      </a>
+    </header>
+
+    <div class="contact-card">
+      <h2>Contact Us</h2>
+      <p class="intro-text">Have a question, feedback, or a local restaurant special we should add? Send us a message below.</p>
+
+      <!-- Replace action="#" with your Formspree / Web3Forms endpoint to receive emails -->
+     <form id="contactForm" action="#" method="POST">
+        <!-- Hidden honeypot field: invisible to humans, traps automated bots -->
+        <input type="text" name="_gotcha" style="display:none !important" tabindex="-1" autocomplete="off">
+
+        <div class="form-group">
+          <label for="name">Name *</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number <span class="optional-tag">(Optional)</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="(765) 555-0199">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Comment / Message *</label>
+          <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+        <div class="form-status" id="formStatus">Thank you! Your message has been submitted.</div>
+      </form>
+    </div>
+
+     <footer class="site-footer">
+        <p>
+          &copy; 2026 Boiler Specials &bull;
+          A <strong>Martins Media, LLC</strong> Property &bull;
+          <a href="contact.html">Contact Us</a>
+        </p>
+      </footer>
+  </div>
+
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      const form = e.target;
+      const honeypot = form.querySelector('input[name="_gotcha"]');
+
+      // Silently block submission if the hidden honeypot was filled out
+      if (honeypot && honeypot.value !== "") {
+        e.preventDefault();
+        return;
+      }
+
+      if (form.getAttribute('action') === '#') {
+        e.preventDefault();
+        document.getElementById('formStatus').style.display = 'block';
+        form.reset();
+      }
+    });
+  </script>
+</body>
+</html>

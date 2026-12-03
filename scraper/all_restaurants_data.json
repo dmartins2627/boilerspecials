@@ -1,0 +1,88 @@
+[
+  {
+    "id": 13,
+    "name": "People's Brewing Co.",
+    "logo": "logos/peoples_brewing.png",
+    "isFeatured": false,
+    "address": "2006 N. 9th St., Lafayette, IN 47904",
+    "phone": "833-296-1918",
+    "specials": [
+      {
+        "id": "peoplesbre-1",
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "title": "Happy Hour",
+        "Description": "Monday-Friday 2-5pm: Monthly Rotating Food Specials and $2 off Select Pints, Snifters, and Mugs!"
+      },
+      {
+        "id": "peoplesbre-2",
+        "days": [
+          "Monthly"
+        ],
+        "title": "Monthly Rotating Food Specials",
+        "Description": "Monthly Rotating Food Specials available."
+      },
+      {
+        "id": "peoplesbre-3",
+        "days": [
+          "Monday"
+        ],
+        "title": "Mug Club Monday",
+        "Description": "Join the People's People Mug Club to enjoy $1.00 off all beers and 1/2 off our \"To Start or Share\" menu every Monday, dine-in only!"
+      },
+      {
+        "id": "peoplesbre-4",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Flat Tuesday",
+        "Description": "Build Your Own Flatbread and Ol' Tavern BBQ Flatbread are $2.00 off all day! Plus, People's Live brings live music on Tuesday nights from 6-8 PM!"
+      },
+      {
+        "id": "peoplesbre-5",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "$3.00 off Growler Refills",
+        "Description": "All available growler refills are $3.00 off every Wednesday all day!"
+      },
+      {
+        "id": "peoplesbre-6",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Pint Night",
+        "Description": "$1.00 off all our pints and snifters! Plus, People's Events (games, crafts, etc.) start at 6 PM!"
+      },
+      {
+        "id": "peoplesbre-7",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Lunch Special",
+        "Description": "Join us for lunch (Noon-2pm) on Friday for $1.00 off Sandwiches!"
+      },
+      {
+        "id": "peoplesbre-8",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Carryout Cans",
+        "Description": "All our 4 Packs are $1.00 off and cases an extra $6.00 off every Friday."
+      },
+      {
+        "id": "peoplesbre-9",
+        "days": [
+          "Sunday"
+        ],
+        "title": "Sunday Flagship Growlers",
+        "Description": "Get a growler refill of available Flagship beers for $3.00 off regular price every Sunday!"
+      }
+    ]
+  }
+]
