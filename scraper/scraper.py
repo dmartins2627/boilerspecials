@@ -315,7 +315,7 @@ def run_all_scrapers(config_file="restaurant_config.json"):
         specials, model_used = parse_specials_with_ai(raw_text, slug)
       elif source_type == "image":
         img_bytes = extract_image_bytes(r["url"])
-        specials, model_used = parse_specials_from_image(
+        specials, model_used = parse_specials_from_images(
           [(img_bytes, "image/png")], slug)
       elif source_type == "webpage_images":
         page_images = extract_page_images(r["url"])

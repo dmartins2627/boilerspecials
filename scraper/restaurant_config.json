@@ -1,11 +1,153 @@
 [
-   {
+  {
+	  "id": 1,
+	  "name": "Old Buffalo's Outpost Bar & Grill",
+	  "url": "https://olbuffalo.com/",
+	  "source_type": "static_html",
+	  "logo": "logos/old_buffalos.jpg",
+	  "address": "2511 Old US 231 South, Lafayette, IN 47909"
+  },
+  {
+    "id": 2,
+    "name": "Wings Etc. Grill & Pub",
+    "url": "https://www.wingsetc.com/daily-specials/menu/special-promotions-daily-specials/",
+    "source_type": "static_html",
+    "logo": "logos/wings_etc.png",
+    "address": "3536 Genoa Dr, West Lafayette, IN 47906",
+	"phone": "765-588-6740"
+  },
+  {
+    "id": 3,
+    "name": "Walt's Pub & Grill",
+    "url": "https://waltspub.com/specials",
+    "source_type": "static_html",
+    "logo": "logos/walts.png",
+    "address": "1012 Kalberer Rd, West Lafayette, IN 47906"
+  },
+	{
+    "id": 4,
+    "name": "Boomerangs",
+    "url": "https://www.boomerangssocial.com/special",
+    "source_type": "static_html",
+    "logo": "logos/boomerangs.jpg",
+    "address": "352 East State Street, West Lafayette, IN 47906",
+    "phone": "765-269-7453"
+  },
+    {
+    "id": 5,
+    "name": "Digby's Pub and Patio",
+    "url": "https://www.digbyspub.com/lafayette-digby-s-pub-and-patio-happy-hours-specials",
+    "source_type": "static_html",
+    "logo": "logos/digbys.jpg",
+    "address": "133 N. 4th St., Lafayette, IN 47901",
+    "phone": "765-269-7179"
+  },
+    {
+    "id": 6,
+    "name": "Burt's Place",
+    "url": "https://burtsplacelafayette.com/lafayette-burt-s-place-happy-hours-specials",
+    "source_type": "static_html",
+    "logo": "logos/burts_place.png",
+    "address": "623 Main St., Lafayette, IN 47901",
+    "phone": "765-607-4561"
+  },
+    {
+    "id": 7,
+    "name": "The Tap",
+    "url": "https://thetapbeerbar.com/wp-content/uploads/2026/10/Bold-Daily-Specials-Poster.png",
+    "source_type": "image",
+    "logo": "logos/the_tap.png",
+    "address": "100 S. Chauncey Ave., West Lafayette, IN 47906",
+    "phone": "765-588-6694"
+  },
+    {
+    "id": 8,
+    "name": "Knickerbocker Saloon",
+    "url": "https://knickerbockersaloon.net/?page_id=66",
+    "source_type": "static_html",
+    "logo": "logos/knickerbocker.jpg",
+    "address": "113 N. 5th St., Lafayette, IN 47901",
+    "phone": "765-423-2234"
+  },
+    {
+    "id": 9,
+    "name": "Brothers Bar and Grill",
+    "url": "https://www.brothersbar.com/westlafayette",
+    "source_type": "static_html",
+    "logo": "logos/brothers.jpg",
+    "address": "306 W. State St., West Lafayette, IN 47906",
+    "phone": "765-746-1090"
+  },
+    {
+    "id": 10,
+    "name": "Country Cafe",
+    "url": "https://countrycafelafayettein.com/#specials",
+    "source_type": "static_html",
+    "logo": "logos/country_cafe.svg",
+    "address": "3161 Teal Rd., Lafayette, IN 47905",
+    "phone": "765-838-3334"
+  },
+    {
+    "id": 11,
+    "name": "El Molino Mexican Restaurant",
+    "url": "https://elmolinomex.com/lafayette-el-molino-mexican-restaurant-and-cantina-happy-hours-specials",
+    "source_type": "static_html",
+    "logo": "logos/el_molino.jpg",
+    "address": "109 Beck Ln., Lafayette, IN 47909",
+    "phone": "765-607-2905"
+  },
+    {
+    "id": 12,
+    "name": "La Fiesta Burrito",
+    "url": "https://lafiestaburrito.net/wp-content/uploads/2025/04/LFB-Menus-One-Page_v20.pdf",
+    "source_type": "pdf",
+    "logo": "logos/la_fiesta_burrito.png",
+    "address": "2122 Veterans Memorial Pkwy S, Lafayette, IN 47909",
+    "phone": "765-250-8956"
+  },
+    {
     "id": 13,
     "name": "People's Brewing Co.",
     "url": "https://peoplesbrew.com/taproom/",
-    "source_type": "webpage_images",
+    "source_type": "dynamic_js",
     "logo": "logos/peoples_brewing.png",
     "address": "2006 N. 9th St., Lafayette, IN 47904",
     "phone": "833-296-1918"
+  },
+    {
+    "id": 14,
+    "name": "Mitchell's Mex",
+    "url": "https://mitchellsmex.com/lafayette-mitchell-s-mex-happy-hours-specials",
+    "source_type": "static_html",
+    "logo": "logos/mitchells_mex.png",
+    "address": "2840 S. Creasy Ln., Lafayette, IN 47905",
+    "phone": "765-838-2128"
+  },
+    {
+    "id": 15,
+    "name": "Chili's Bar and Grill",
+    "url": "https://www.chilis.com/locations/us/indiana/lafayette/lafayette-in?utm_source=google&utm_medium=local&utm_campaign=Chilis",
+    "source_type": "static_html",
+    "logo": "logos/chilis.png",
+    "address": "3980 South Street, Lafayette, IN 47905",
+    "phone": "765-449-8430"
+  },
+    {
+    "id": 16,
+    "name": "Noble Roman's Craft Pizza & Pub",
+    "url": "https://www.nrpizzapub.com/daily-specials",
+    "source_type": "static_html",
+    "logo": "logos/noble_romans.png",
+    "address": "3540 IN 38 East, Lafayette, IN 47905",
+    "phone": "765-613-0123"
+  },
+    {
+    "id": 17,
+    "name": "Hunters Pub",
+    "url": "https://www.huntersportsbar.com/",
+    "source_type": "static_html",
+    "logo": "logos/hunters_pub.png",
+    "address": "1092 Sagamore Parkway, West Lafayette, IN 47906",
+    "phone": "765-463-7785"
   }
 ]

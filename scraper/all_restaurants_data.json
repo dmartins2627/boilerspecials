@@ -1,14 +1,362 @@
 [
   {
-    "id": 13,
-    "name": "People's Brewing Co.",
-    "logo": "logos/peoples_brewing.png",
+    "id": 1,
+    "name": "Old Buffalo's Outpost Bar & Grill",
+    "logo": "logos/old_buffalos.jpg",
     "isFeatured": false,
-    "address": "2006 N. 9th St., Lafayette, IN 47904",
-    "phone": "833-296-1918",
+    "address": "2511 Old US 231 South, Lafayette, IN 47909",
+    "phone": "",
     "specials": [
       {
-        "id": "peoplesbre-1",
+        "id": "oldbuffalo-1",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Lunch Special",
+        "Description": "Roasted Pork Loin with Scalloped Potatoes and Veggies or Grilled Cheese and Tomato Soup for $10.25"
+      },
+      {
+        "id": "oldbuffalo-2",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tuesday Lunch Special",
+        "Description": "Turkey Manhattan with Mashed Potatoes and Veggies for $10.25"
+      },
+      {
+        "id": "oldbuffalo-3",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Lunch Special",
+        "Description": "Lasagna with Side Salad and Garlic Toast for $10.25"
+      },
+      {
+        "id": "oldbuffalo-4",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Lunch Special",
+        "Description": "BBQ Ribs with Mac+Chz and Slaw for $10.25"
+      },
+      {
+        "id": "oldbuffalo-5",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Lunch Special",
+        "Description": "Prime Rib with Red Potatoes and Veggies for $11.25"
+      },
+      {
+        "id": "oldbuffalo-6",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Saturday Lunch Special",
+        "Description": "BBQ Sandwich Basket for $10.95"
+      },
+      {
+        "id": "oldbuffalo-7",
+        "days": [
+          "Monthly"
+        ],
+        "title": "Sandwich of the Month",
+        "Description": "Hawaiian Chicken for $10.95"
+      },
+      {
+        "id": "oldbuffalo-8",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Dinner Special",
+        "Description": "95\u00a2 Traditional or Char-Buffed Wings (dine-in only)"
+      },
+      {
+        "id": "oldbuffalo-9",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tuesday Dinner Special",
+        "Description": "Tenderloin Baskets - Breaded/Grilled for $9.95"
+      },
+      {
+        "id": "oldbuffalo-10",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tequila 2'sDay",
+        "Description": "$2 Beef Tacos (5pm to 9pm, dine-in only)"
+      },
+      {
+        "id": "oldbuffalo-11",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Dinner Special",
+        "Description": "Big Angus Basket for $9.95"
+      },
+      {
+        "id": "oldbuffalo-12",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Dinner Special",
+        "Description": "BBQ Ribs 1/2 Rack for $12.95, Full Rack for $15.95"
+      },
+      {
+        "id": "oldbuffalo-13",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Dinner Special",
+        "Description": "Prime Rib for $23.95, Grilled Chicken Breast for $15.95, Hand-Breaded Catfish Fillet for $15.95"
+      },
+      {
+        "id": "oldbuffalo-14",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Saturday Dinner Special",
+        "Description": "14oz NY Strip for $23.95, Grilled Chicken Breast for $15.95, Hand-Breaded Catfish Fillet for $15.95"
+      },
+      {
+        "id": "oldbuffalo-15",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Drink Special",
+        "Description": "$2.75 Domestic or $4.75 Craft Pints"
+      },
+      {
+        "id": "oldbuffalo-16",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tuesday Drink Special",
+        "Description": "$3.25 Premium Well Drinks"
+      },
+      {
+        "id": "oldbuffalo-17",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tequila 2'sDay Drinks",
+        "Description": "$2 Old Buffalo's Patron Barrel Select Reposado Shots, $2 Margaritas (5pm to 9pm)"
+      },
+      {
+        "id": "oldbuffalo-18",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Drink Special",
+        "Description": "$2.75 Domestic or $4.75 Craft Pints"
+      },
+      {
+        "id": "oldbuffalo-19",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Drink Special",
+        "Description": "$16 Domestic Buckets"
+      },
+      {
+        "id": "oldbuffalo-20",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Drink Special",
+        "Description": "$3.95 Wines by the Glass"
+      },
+      {
+        "id": "oldbuffalo-21",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Saturday Drink Special",
+        "Description": "$4.75 Domestic or $6 Craft 24oz Drafts, $5.50 Long Islands"
+      },
+      {
+        "id": "oldbuffalo-22",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Saturday Happy Hour",
+        "Description": "$3 Screwdrivers, Greyhounds, Mimosas and Bloody Marys (11am to 2pm)"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Wings Etc. Grill & Pub",
+    "logo": "logos/wings_etc.png",
+    "isFeatured": false,
+    "address": "3536 Genoa Dr, West Lafayette, IN 47906",
+    "phone": "765-588-6740",
+    "specials": [
+      {
+        "id": "wingsetc.g-1",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Wings and Domestic Bottles",
+        "Description": "Traditional Wings, Boneless Wings, and Domestic Bottles specials."
+      },
+      {
+        "id": "wingsetc.g-2",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tuesday Diner Burger and Domestic Pints",
+        "Description": "Diner Burger and Domestic Pints specials."
+      },
+      {
+        "id": "wingsetc.g-3",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Buffalo Shrimp and Domestic Schooners",
+        "Description": "Buffalo Shrimp and Domestic Schooners specials."
+      },
+      {
+        "id": "wingsetc.g-4",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Boneless Wings and Domestic Pitchers",
+        "Description": "Boneless Wings and 60 oz. Domestic Pitchers specials."
+      },
+      {
+        "id": "wingsetc.g-5",
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "title": "Lunch Specials",
+        "Description": "Available Monday through Friday from 11 am to 2 pm featuring Chicken Tenders, Buffalo Chicken Wrap, Crispy Chicken Bacon Wrap, Grilled Chicken Wrap, All-American Diner Burger, \u201cHawgzilla\u201d Pulled Pork Sandwich, Traditional Wings, and Boneless Wings."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Walt's Pub & Grill",
+    "logo": "logos/walts.png",
+    "isFeatured": false,
+    "address": "1012 Kalberer Rd, West Lafayette, IN 47906",
+    "phone": "",
+    "specials": [
+      {
+        "id": "waltspub&g-1",
+        "days": [
+          "Friday"
+        ],
+        "title": "Dinner Specials",
+        "Description": "Dinner Specials Starting at 5pm from 5 pm - 11 pm"
+      },
+      {
+        "id": "waltspub&g-2",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Dinner Specials",
+        "Description": "Dinner Specials Starting at 5pm from 5 pm - 11 pm"
+      },
+      {
+        "id": "waltspub&g-3",
+        "days": [
+          "Sunday"
+        ],
+        "title": "Sunday Brunch",
+        "Description": "Serving brunch every Sunday from 10 am - 2 pm"
+      },
+      {
+        "id": "waltspub&g-4",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Kids Eat Free",
+        "Description": "Kids eat FREE on Tuesdays with purchase of adult entree from 11 am - 10 pm"
+      },
+      {
+        "id": "waltspub&g-5",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wing Special",
+        "Description": "In-house special Buy one regular order of wings, get one on us! Join us every Wednesday for wing specials from 11 am - 10 pm"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Boomerangs",
+    "logo": "logos/boomerangs.jpg",
+    "isFeatured": false,
+    "address": "352 East State Street, West Lafayette, IN 47906",
+    "phone": "765-269-7453",
+    "specials": [
+      {
+        "id": "boomerangs-1",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tuesday Specials",
+        "Description": "$10 Handhelds, $8 Craft Pitchers, and $6 Margarita Pitchers."
+      },
+      {
+        "id": "boomerangs-2",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Specials",
+        "Description": "$10 Boneless Wings and $3 Yuengling Pints."
+      },
+      {
+        "id": "boomerangs-3",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Specials",
+        "Description": "$10 Pan Crusted Chicken and $3 Long Island Pitchers."
+      },
+      {
+        "id": "boomerangs-4",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Specials",
+        "Description": "$10 Hot Honey Pizza, $5 Domestic Pitchers, and $4 Double Wells."
+      },
+      {
+        "id": "boomerangs-5",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Saturday Specials",
+        "Description": "$10 Boneless Wings, $5 24oz Stadium Cups (Bud Light & Mich Ultra), $4 Seltzers (High Noon, White Claw, Sun Cruiser), $3 Long Island Pitchers, and $2 Busch Lights."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Digby's Pub and Patio",
+    "logo": "logos/digbys.jpg",
+    "isFeatured": false,
+    "address": "133 N. 4th St., Lafayette, IN 47901",
+    "phone": "765-269-7179",
+    "specials": [
+      {
+        "id": "digbyspuba-1",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Drink and Food Specials",
+        "Description": "Doubles for the price of singles, $7 Beer & a Shot, and $9.99 Chicken Sliders."
+      },
+      {
+        "id": "digbyspuba-2",
         "days": [
           "Monday",
           "Tuesday",
@@ -17,71 +365,832 @@
           "Friday"
         ],
         "title": "Happy Hour",
-        "Description": "Monday-Friday 2-5pm: Monthly Rotating Food Specials and $2 off Select Pints, Snifters, and Mugs!"
+        "Description": "Half-priced apps, $3 Digby's Lemonade, $3 Domestic Beer, and $5 Beer & a Shot. Available Monday-Friday 2:00 PM - 5:00 PM."
       },
       {
-        "id": "peoplesbre-2",
-        "days": [
-          "Monthly"
-        ],
-        "title": "Monthly Rotating Food Specials",
-        "Description": "Monthly Rotating Food Specials available."
-      },
-      {
-        "id": "peoplesbre-3",
-        "days": [
-          "Monday"
-        ],
-        "title": "Mug Club Monday",
-        "Description": "Join the People's People Mug Club to enjoy $1.00 off all beers and 1/2 off our \"To Start or Share\" menu every Monday, dine-in only!"
-      },
-      {
-        "id": "peoplesbre-4",
-        "days": [
-          "Tuesday"
-        ],
-        "title": "Flat Tuesday",
-        "Description": "Build Your Own Flatbread and Ol' Tavern BBQ Flatbread are $2.00 off all day! Plus, People's Live brings live music on Tuesday nights from 6-8 PM!"
-      },
-      {
-        "id": "peoplesbre-5",
-        "days": [
-          "Wednesday"
-        ],
-        "title": "$3.00 off Growler Refills",
-        "Description": "All available growler refills are $3.00 off every Wednesday all day!"
-      },
-      {
-        "id": "peoplesbre-6",
-        "days": [
-          "Thursday"
-        ],
-        "title": "Thursday Pint Night",
-        "Description": "$1.00 off all our pints and snifters! Plus, People's Events (games, crafts, etc.) start at 6 PM!"
-      },
-      {
-        "id": "peoplesbre-7",
+        "id": "digbyspuba-3",
         "days": [
           "Friday"
         ],
-        "title": "Friday Lunch Special",
-        "Description": "Join us for lunch (Noon-2pm) on Friday for $1.00 off Sandwiches!"
+        "title": "Friday Specials",
+        "Description": "$10.99 Fish 'n Chips, $4 Wells, $5 Lemon Drop Shot, and $5 Any Tea Shot."
       },
       {
-        "id": "peoplesbre-8",
+        "id": "digbyspuba-4",
         "days": [
-          "Friday"
+          "Saturday"
         ],
-        "title": "Friday Carryout Cans",
-        "Description": "All our 4 Packs are $1.00 off and cases an extra $6.00 off every Friday."
+        "title": "Saturday Drink Specials",
+        "Description": "$4 Grape or Cherry Bomb, $6 Smarties, and $6 Vodka Redbull."
       },
       {
-        "id": "peoplesbre-9",
+        "id": "digbyspuba-5",
         "days": [
           "Sunday"
         ],
-        "title": "Sunday Flagship Growlers",
-        "Description": "Get a growler refill of available Flagship beers for $3.00 off regular price every Sunday!"
+        "title": "Sunday Brunch & Drink Specials",
+        "Description": "$4 Bloody Mary's, $4 Screwdrivers, $4 Mimosas, and $15 Domestic Buckets."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Burt's Place",
+    "logo": "logos/burts_place.png",
+    "isFeatured": false,
+    "address": "623 Main St., Lafayette, IN 47901",
+    "phone": "765-607-4561",
+    "specials": [
+      {
+        "id": "burtsplace-1",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "1/2 Price Bottles of Wine",
+        "Description": "1/2 Price Bottles of Wine from 04:00 PM - 10:00 PM"
+      },
+      {
+        "id": "burtsplace-2",
+        "days": [
+          "Thursday"
+        ],
+        "title": "$25 Pitchers and Pies",
+        "Description": "Pitcher of draft beer and 12\" two topping deep or thin crust pizza from 04:00 PM - 10:00 PM"
+      },
+      {
+        "id": "burtsplace-3",
+        "days": [
+          "Friday"
+        ],
+        "title": "$2 off Fanta Friday craft cocktails",
+        "Description": "$2 off Fanta Friday craft cocktails from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "burtsplace-4",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Weekend Pizza and Breadsticks Special",
+        "Description": "Breadsticks $3, 12\" 1 topping deep dish pizza - $16, 12\" 1 topping thin crust pizza - $10 from 12:00 PM - 04:00 PM"
+      },
+      {
+        "id": "burtsplace-5",
+        "days": [
+          "Sunday"
+        ],
+        "title": "Weekend Pizza and Breadsticks Special",
+        "Description": "Breadsticks $3, 12\" 1 topping deep dish pizza - $16, 12\" 1 topping thin crust pizza - $10 from 12:00 PM - 04:00 PM"
+      },
+      {
+        "id": "burtsplace-6",
+        "days": [
+          "Monday"
+        ],
+        "title": "10\" 2 topping thin crust pizza - $10",
+        "Description": "10\" 2 topping thin crust pizza - $10 from 04:00 PM - 10:00 PM"
+      },
+      {
+        "id": "burtsplace-7",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "$10 Appetizer Trios & Tall Domestic Beers",
+        "Description": "$10 Appetizer Trios and $2.22 Tall Domestic Beers (16 OZ) from 04:00 PM - 10:00 PM"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "The Tap",
+    "logo": "logos/the_tap.png",
+    "isFeatured": false,
+    "address": "100 S. Chauncey Ave., West Lafayette, IN 47906",
+    "phone": "765-588-6694",
+    "specials": [
+      {
+        "id": "thetap-1",
+        "days": [
+          "Monday"
+        ],
+        "title": "$5 Margs",
+        "Description": "$5 Margaritas"
+      },
+      {
+        "id": "thetap-2",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "$2 Wells & $4 Double Wells",
+        "Description": "$2 wells and $4 double wells"
+      },
+      {
+        "id": "thetap-3",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "$1 Traditional Wings",
+        "Description": "$1 traditional wings"
+      },
+      {
+        "id": "thetap-4",
+        "days": [
+          "Thursday"
+        ],
+        "title": "$8 Core Tap Beer Growler Fills & $5 Mojitos",
+        "Description": "$8 core tap beer growler fills and $5 mojitos"
+      },
+      {
+        "id": "thetap-5",
+        "days": [
+          "Friday"
+        ],
+        "title": "$20 Canned Cocktail Buckets (5)",
+        "Description": "$20 canned cocktail buckets (5)"
+      },
+      {
+        "id": "thetap-6",
+        "days": [
+          "Saturday"
+        ],
+        "title": "$5 Jameson, Captain Morgan, and Tito's Shots",
+        "Description": "$5 Jameson, Captain Morgan, and Tito's shots"
+      },
+      {
+        "id": "thetap-7",
+        "days": [
+          "Sunday"
+        ],
+        "title": "$8 Core Tap Beer Growler Fills",
+        "Description": "$8 core tap beer growler fills"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Knickerbocker Saloon",
+    "logo": "logos/knickerbocker.jpg",
+    "isFeatured": false,
+    "address": "113 N. 5th St., Lafayette, IN 47901",
+    "phone": "765-423-2234",
+    "specials": [
+      {
+        "id": "knickerboc-1",
+        "days": [
+          "Sunday"
+        ],
+        "title": "Sunday Well Drinks",
+        "Description": "$4 Well Drinks"
+      },
+      {
+        "id": "knickerboc-2",
+        "days": [
+          "Monday"
+        ],
+        "title": "Karaoke Night",
+        "Description": "$6 Shot & Beer Karaoke Night!"
+      },
+      {
+        "id": "knickerboc-3",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Wine Night",
+        "Description": "$6 Glass & 1/2 price Bottles of Wine"
+      },
+      {
+        "id": "knickerboc-4",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Martini Night & Live Jazz",
+        "Description": "Martini Night! Live Jazz!"
+      },
+      {
+        "id": "knickerboc-5",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Double Cocktails",
+        "Description": "Double Cocktails for Single price"
+      },
+      {
+        "id": "knickerboc-6",
+        "days": [
+          "Friday",
+          "Saturday"
+        ],
+        "title": "Live Music & Features",
+        "Description": "LIVE MUSIC New weekly Features & Sampling Events (check availability)"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Brothers Bar and Grill",
+    "logo": "logos/brothers.jpg",
+    "isFeatured": false,
+    "address": "306 W. State St., West Lafayette, IN 47906",
+    "phone": "765-746-1090",
+    "specials": [
+      {
+        "id": "brothersba-1",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Drink Specials",
+        "Description": "$3 Double Well Mixers, $3 Domestic Drafts, and $6 ALL 32oz. LIT Pitchers."
+      },
+      {
+        "id": "brothersba-2",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tuesday Mug Club Specials",
+        "Description": "$3 MUG CLUB! $2.50 Busch Light [Refill], $3 Domestic Draft [Refill], $3 Double Well Mixer [Refill], $3.50 OG Long Island [Refill], $3.50 Craft/Import [Refill], and $3 Lemon Drop Shots."
+      },
+      {
+        "id": "brothersba-3",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Food and Drink Specials",
+        "Description": "25\u00a2 WINGS 9pm-Gone (Dine-In Only*), $2 Busch Light Cans, $3 Double Well Mixers, $4 Jager Bombs, and $6 ALL 32oz. LIT Pitchers."
+      },
+      {
+        "id": "brothersba-4",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Drink Specials",
+        "Description": "$1 Cherry Bombs, $2 Double Well Mixers, and $6 ALL 32oz. LIT Pitchers."
+      },
+      {
+        "id": "brothersba-5",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Drink Specials",
+        "Description": "$4.50 Corona Bottles, $5 Double Well Mixers, and $7 32oz. OG LIT Pitchers."
+      },
+      {
+        "id": "brothersba-6",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Saturday Drink Specials",
+        "Description": "$4 Fireball Shots, $6 Double Vodka Red Bulls, $6 Double Well Mixers, and $8 32oz. Swamp Water Pitchers."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Country Cafe",
+    "logo": "logos/country_cafe.svg",
+    "isFeatured": false,
+    "address": "3161 Teal Rd., Lafayette, IN 47905",
+    "phone": "765-838-3334",
+    "specials": []
+  },
+  {
+    "id": 11,
+    "name": "El Molino Mexican Restaurant",
+    "logo": "logos/el_molino.jpg",
+    "isFeatured": false,
+    "address": "109 Beck Ln., Lafayette, IN 47909",
+    "phone": "765-607-2905",
+    "specials": [
+      {
+        "id": "elmolinome-1",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "27oz Pi\u00f1a Margarita",
+        "Description": "27oz Pi\u00f1a Margarita for $11 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-2",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Lunch Chimichanga",
+        "Description": "Lunch Chimichanga for $11 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-3",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Quesadilla Fajita",
+        "Description": "Quesadilla Fajita for $15 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-4",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Enchiladas Verdes",
+        "Description": "Enchiladas Verdes for $14 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-5",
+        "days": [
+          "Thursday"
+        ],
+        "title": "P Supremo",
+        "Description": "P Supremo for $17 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-6",
+        "days": [
+          "Thursday"
+        ],
+        "title": "27oz Lime Margarita",
+        "Description": "27oz Lime Margarita for $10 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-7",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Quesadilla Hawaiana",
+        "Description": "Quesadilla Hawaiana for $16 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-8",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Lunch Fajitas",
+        "Description": "Lunch Fajitas for $11 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-9",
+        "days": [
+          "Friday"
+        ],
+        "title": "46oz Flavored Margarita",
+        "Description": "46oz Flavored Margarita for $16 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-10",
+        "days": [
+          "Friday"
+        ],
+        "title": "Q Tex",
+        "Description": "Q Tex for $16 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-11",
+        "days": [
+          "Friday"
+        ],
+        "title": "Burritos Deluxe",
+        "Description": "Burritos Deluxe for $15 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-12",
+        "days": [
+          "Friday"
+        ],
+        "title": "Lunch Pollo con Arroz",
+        "Description": "Lunch Pollo con Arroz for $11 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-13",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Pollo Fiesta",
+        "Description": "Pollo Fiesta for $15 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-14",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Nachos Texanos",
+        "Description": "Nachos Texanos for $15 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-15",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Lunch Burrito Loco",
+        "Description": "Lunch Burrito Loco for $11 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-16",
+        "days": [
+          "Monday"
+        ],
+        "title": "Burrito Roqueta",
+        "Description": "Burrito Roqueta for $11 from 02:00 PM - 08:00 PM"
+      },
+      {
+        "id": "elmolinome-17",
+        "days": [
+          "Monday"
+        ],
+        "title": "22oz Lime Margarita",
+        "Description": "22oz Lime Margarita for $8 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-18",
+        "days": [
+          "Monday"
+        ],
+        "title": "Carnitas Verdes",
+        "Description": "Carnitas Verdes for $15 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-19",
+        "days": [
+          "Monday"
+        ],
+        "title": "Nachos Carbon",
+        "Description": "Nachos Carbon for $16 from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-20",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Taco Special",
+        "Description": "Steak tacos, Al Pastor tacos, and P Grill tacos are $2 off from 04:00 PM - 06:00 PM"
+      },
+      {
+        "id": "elmolinome-21",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "27oz Flavored Margarita",
+        "Description": "27oz Flavored Margarita for $12 from 04:00 PM - 06:00 PM"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "La Fiesta Burrito",
+    "logo": "logos/la_fiesta_burrito.png",
+    "isFeatured": false,
+    "address": "2122 Veterans Memorial Pkwy S, Lafayette, IN 47909",
+    "phone": "765-250-8956",
+    "specials": [
+      {
+        "id": "lafiestabu-1",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Empanada Special",
+        "Description": "Empanada available for 3.99 each on Tuesdays."
+      },
+      {
+        "id": "lafiestabu-2",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Torta Special",
+        "Description": "Torta available for 4.99 on Wednesdays."
+      },
+      {
+        "id": "lafiestabu-3",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Huarache Special",
+        "Description": "Huarache available for 8.99 on Thursdays."
+      },
+      {
+        "id": "lafiestabu-4",
+        "days": [
+          "Friday"
+        ],
+        "title": "Burrito Special",
+        "Description": "Burrito available for 8.99 on Fridays."
+      },
+      {
+        "id": "lafiestabu-5",
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "title": "Consome de Borrego",
+        "Description": "Lamb broth available for 11.99 on weekends."
+      },
+      {
+        "id": "lafiestabu-6",
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "title": "Barbacoa de Borrego",
+        "Description": "Lamb barbacoa available for 17.99 on weekends."
+      },
+      {
+        "id": "lafiestabu-7",
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "title": "Birria de Res",
+        "Description": "Beef birria available for 16.99 on weekends."
+      },
+      {
+        "id": "lafiestabu-8",
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "title": "Barbacoa de Res",
+        "Description": "Beef barbacoa available for 16.99 on weekends."
+      },
+      {
+        "id": "lafiestabu-9",
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "title": "Caldo del Dia",
+        "Description": "Soup of the day available for 16.99 on weekends."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "People's Brewing Co.",
+    "logo": "logos/peoples_brewing.png",
+    "isFeatured": false,
+    "address": "2006 N. 9th St., Lafayette, IN 47904",
+    "phone": "833-296-1918",
+    "specials": []
+  },
+  {
+    "id": 14,
+    "name": "Mitchell's Mex",
+    "logo": "logos/mitchells_mex.png",
+    "isFeatured": false,
+    "address": "2840 S. Creasy Ln., Lafayette, IN 47905",
+    "phone": "765-838-2128",
+    "specials": []
+  },
+  {
+    "id": 15,
+    "name": "Chili's Bar and Grill",
+    "logo": "logos/chilis.png",
+    "isFeatured": false,
+    "address": "3980 South Street, Lafayette, IN 47905",
+    "phone": "765-449-8430",
+    "specials": [
+      {
+        "id": "chilisbara-1",
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "title": "Happy Hour Drinks",
+        "Description": "Enjoy happy hour specials Monday through Friday from 3 PM to 6 PM featuring $3 domestic drafts, $4 select large drafts and imports, $5 wine and premium drafts, $6 Margarita of the Month, and $7 Tequila Classic Marg."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Noble Roman's Craft Pizza & Pub",
+    "logo": "logos/noble_romans.png",
+    "isFeatured": false,
+    "address": "3540 IN 38 East, Lafayette, IN 47905",
+    "phone": "765-613-0123",
+    "specials": [
+      {
+        "id": "nobleroman-1",
+        "days": [
+          "Monday"
+        ],
+        "title": "Kids Day",
+        "Description": "Kids eat for free! Two free Kids Entrees with the purchase of a large pizza at regular price."
+      },
+      {
+        "id": "nobleroman-2",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Beer Special",
+        "Description": "$3.95 Domestic/Import Pints & Bottles | $4.95 Craft Pints"
+      },
+      {
+        "id": "nobleroman-3",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Wine Special",
+        "Description": "$6 By the Glass"
+      },
+      {
+        "id": "nobleroman-4",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Date Night",
+        "Description": "Two free slices of cheesecake with the purchase of a large pizza at regular price."
+      },
+      {
+        "id": "nobleroman-5",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tuesday Beer Special",
+        "Description": "50% Off Domestic Pitchers (48oz)"
+      },
+      {
+        "id": "nobleroman-6",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Tuesday Wine Special",
+        "Description": "1/2 Price Full Bottles"
+      },
+      {
+        "id": "nobleroman-7",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Senior Day",
+        "Description": "Guests 60 and over receive 20% off all food purchases."
+      },
+      {
+        "id": "nobleroman-8",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Tall Beer Special",
+        "Description": "$4.95 Domestic/Imports | $6.95 Craft"
+      },
+      {
+        "id": "nobleroman-9",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Wine Special",
+        "Description": "1/2 Price Full Bottles"
+      },
+      {
+        "id": "nobleroman-10",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Pasta Day",
+        "Description": "15% Off all pasta dishes."
+      },
+      {
+        "id": "nobleroman-11",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Beer Special",
+        "Description": "$3.95 Domestic/Import Pints & Bottles | $4.95 Craft Pints"
+      },
+      {
+        "id": "nobleroman-12",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Wine Special",
+        "Description": "$6 By the Glass"
+      },
+      {
+        "id": "nobleroman-13",
+        "days": [
+          "Friday"
+        ],
+        "title": "Specialty Pizza Day",
+        "Description": "10% Off selected Signature or House pizza. Ask in-store for details."
+      },
+      {
+        "id": "nobleroman-14",
+        "days": [
+          "Friday"
+        ],
+        "title": "Sangria Wine Cooler Special",
+        "Description": "$6 Tall Glass or $10 Pitcher"
+      },
+      {
+        "id": "nobleroman-15",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Free Topping Day",
+        "Description": "Selected topping added free to any pizza. Ask in-store for details."
+      },
+      {
+        "id": "nobleroman-16",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Sangria Wine Cooler Special",
+        "Description": "$6 Tall Glass or $10 Pitcher"
+      },
+      {
+        "id": "nobleroman-17",
+        "days": [
+          "Sunday"
+        ],
+        "title": "Sicilian Slider Day",
+        "Description": "Cheese or pepperoni. 4 for $5 | 8 for $10 | 12 for $15"
+      },
+      {
+        "id": "nobleroman-18",
+        "days": [
+          "Sunday"
+        ],
+        "title": "Beer Flights",
+        "Description": "Any 4 Draft Beers on tap $7"
+      },
+      {
+        "id": "nobleroman-19",
+        "days": [
+          "Sunday"
+        ],
+        "title": "Wine Flights",
+        "Description": "Flight of any 4 wines $8"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Hunters Pub",
+    "logo": "logos/hunters_pub.png",
+    "isFeatured": false,
+    "address": "1092 Sagamore Parkway, West Lafayette, IN 47906",
+    "phone": "765-463-7785",
+    "specials": [
+      {
+        "id": "hunterspub-1",
+        "days": [
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "title": "Trivia",
+        "Description": "Trivia is live on our TV everyday."
+      },
+      {
+        "id": "hunterspub-2",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Chefs Choice",
+        "Description": "Chefs choice with $3.50 White Claw & High Noon."
+      },
+      {
+        "id": "hunterspub-3",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Taco Tuesdays",
+        "Description": "Taco Tuesdays with $5 Classic Margarita's."
+      },
+      {
+        "id": "hunterspub-4",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Wings & Wine",
+        "Description": "$0.95 Traditional Wings 11am-5pm and $10 (9oz) House Wine."
+      },
+      {
+        "id": "hunterspub-5",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Meatloaf",
+        "Description": "Meatloaf w/ Mashed Potatoes and $14 Domestic Bucket."
+      },
+      {
+        "id": "hunterspub-6",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Fish + Chips",
+        "Description": "Fish + Chips with $4 Play Hard Pints or Cans."
+      },
+      {
+        "id": "hunterspub-7",
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "title": "Happy Hour",
+        "Description": "Happy Hour Monday - Friday 2pm - 5pm."
       }
     ]
   }
