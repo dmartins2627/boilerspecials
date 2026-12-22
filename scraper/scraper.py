@@ -1,7 +1,10 @@
 import io
 import json
 import logging
+from pathlib import Path
 import time
+from urllib.parse import urljoin
+
 from dotenv import load_dotenv
 from google import genai
 from google.genai import errors, types
@@ -10,9 +13,19 @@ from playwright.sync_api import sync_playwright
 from pydantic import BaseModel
 import requests
 import trafilatura
-from urllib.parse import urljoin
 
-load_dotenv()
+BASE_DIR = Path(r"C:\Boiler Specials")
+VERSION_DIR = BASE_DIR / "Version 1.0"
+SCRAPER_DIR = VERSION_DIR / "scraper"
+LOG_FILE = SCRAPER_DIR / "scraper.log"
+CONFIG_FILE = SCRAPER_DIR / "restaurant_config.json"
+OUTPUT_FILE = SCRAPER_DIR / "all_restaurants_data.json"
+ENV_FILE = BASE_DIR / ".env"
+
+BASE_DIR.mkdir(parents=True, exist_ok=True)
+VERSION_DIR.mkdir(parents=True, exist_ok=True)
+
+load_dotenv(dotenv_path=ENV_FILE)
 client = genai.Client()
 
 # Configure logging to write to scraper.log and stdout
@@ -20,7 +33,7 @@ logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
     handlers=[
-        logging.FileHandler("scraper.log", encoding="utf-8"),
+        logging.FileHandler(LOG_FILE, encoding="utf-8"),
         logging.StreamHandler(),
     ],
 )
@@ -162,11 +175,71 @@ def extract_raw_text(url: str, source_type: str) -> str:
       browser.close()
       return text
 
+  elif source_type == "menu_tab_js":
+    with sync_playwright() as p:
+      browser = p.chromium.launch(headless=True)
+      page = browser.new_page()
+      page.goto(url, wait_until="domcontentloaded", timeout=250000)
+      page.wait_for_timeout(1500)
+
+      menu_link = page.locator("#MenuPageNavigationLink").first
+      if menu_link.count():
+        menu_link.click()
+        page.wait_for_selector("#menuPage.show", timeout=10000)
+        page.wait_for_timeout(1000)
+
+      page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+      page.wait_for_timeout(1500)
+
+      if page.locator("#menuPage").count():
+        cards = page.locator("#menuPage .specials_card").all_inner_texts()
+        text = "\n---\n".join(c.strip() for c in cards if c.strip())
+        if not text:
+          text = page.locator("#menuPage").inner_text()
+      else:
+        text = page.inner_text("body")
+
+      browser.close()
+      return text
+
+  elif source_type == "square_specials_js":
+    with sync_playwright() as p:
+      browser = p.chromium.launch(headless=True)
+      page = browser.new_page()
+      page.goto(url, wait_until="domcontentloaded", timeout=25000)
+      page.wait_for_timeout(3000)
+
+      # Grab links that look like specials categories
+      links = page.locator("a").all()
+      special_urls = []
+      for link in links:
+        text = (link.inner_text() or "").strip()
+        href = link.get_attribute("href")
+        if href and any(k in text.lower() for k in ("special", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "family meal")):
+          full_url = urljoin(url, href)
+          if full_url not in special_urls and full_url != url:
+            special_urls.append(full_url)
+
+      logger.info("Found %d Square specials links on %s", len(special_urls), url)
+
+      sections = [f"=== MAIN PAGE ===\n{page.inner_text('body')}"]
+      for s_url in special_urls[:10]:  # cap to avoid crawling the whole store
+        try:
+          page.goto(s_url, wait_until="domcontentloaded", timeout=25000)
+          page.wait_for_timeout(2500)
+          sections.append(f"=== {s_url} ===\n{page.inner_text('body')}")
+        except Exception as e:
+          logger.warning("Failed to load Square sub-page %s: %s", s_url, e)
+
+      browser.close()
+      return "\n\n".join(sections)
+
   elif source_type == "pdf":
     resp = requests.get(url, headers=headers, timeout=15)
     resp.raise_for_status()
     with pdfplumber.open(io.BytesIO(resp.content)) as pdf:
       return "\n".join(page.extract_text() or "" for page in pdf.pages)
+
 
   return ""
 
@@ -177,6 +250,7 @@ def extract_image_bytes(url: str) -> bytes:
   resp = requests.get(url, headers=headers, timeout=15)
   resp.raise_for_status()
   return resp.content
+
 
 def extract_page_images(
     url: str, min_width: int = 400, min_height: int = 400
@@ -291,12 +365,12 @@ def parse_specials_from_images(
   parsed = json.loads(response_text)
   return parsed.get("specials", []), model_used
 
-  parsed = json.loads(response_text)
-  return parsed.get("specials", []), model_used
-
 
 # 4. Main Pipeline Runner
-def run_all_scrapers(config_file="restaurant_config.json"):
+def run_all_scrapers(
+    config_file: Path = CONFIG_FILE,
+    output_file: Path = OUTPUT_FILE,
+):
   with open(config_file, "r", encoding="utf-8") as f:
     restaurants = json.load(f)
 
@@ -307,16 +381,19 @@ def run_all_scrapers(config_file="restaurant_config.json"):
     name = r["name"]
     source_type = r["source_type"]
     slug = name.lower().replace(" ", "").replace("'", "")[:10]
-    logger.info("Processing '%s' (slug=%s, source_type=%s)", name, slug, source_type)
+    logger.info(
+        "Processing '%s' (slug=%s, source_type=%s)", name, slug, source_type
+    )
 
     try:
-      if source_type in ["static_html", "dynamic_js", "pdf"]:
+      if source_type in ["static_html", "dynamic_js", "menu_tab_js", "square_specials_js", "pdf"]:
         raw_text = extract_raw_text(r["url"], source_type)
         specials, model_used = parse_specials_with_ai(raw_text, slug)
       elif source_type == "image":
         img_bytes = extract_image_bytes(r["url"])
         specials, model_used = parse_specials_from_images(
-          [(img_bytes, "image/png")], slug)
+            [(img_bytes, "image/png")], slug
+        )
       elif source_type == "webpage_images":
         page_images = extract_page_images(r["url"])
         specials, model_used = parse_specials_from_images(page_images, slug)
@@ -345,12 +422,13 @@ def run_all_scrapers(config_file="restaurant_config.json"):
     except Exception as e:
       logger.error("[%s] Failed for '%s': %s", slug, name, e)
 
-  with open("all_restaurants_data.json", "w", encoding="utf-8") as f:
+  with open(output_file, "w", encoding="utf-8") as f:
     json.dump(final_output, f, indent=2)
 
   logger.info(
-      "Scraper run finished. Wrote %d restaurants to all_restaurants_data.json",
+      "Scraper run finished. Wrote %d restaurants to %s",
       len(final_output),
+      output_file,
   )
 
 

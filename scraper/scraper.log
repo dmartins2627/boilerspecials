@@ -754,3 +754,1585 @@
 2026-12-10 08:44:14,285 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.5-flash-lite'
 2026-12-10 08:44:14,285 [INFO] [hunterspub] Extracted 7 specials using model 'gemini-3.5-flash-lite'
 2026-12-10 08:44:14,302 [INFO] Scraper run finished. Wrote 17 restaurants to all_restaurants_data.json
+2026-12-11 09:46:22,071 [INFO] Starting scraper run for 17 restaurants
+2026-12-11 09:46:22,071 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-11 09:46:22,390 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:46:22,405 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:46:26,282 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:46:26,295 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:26,296 [INFO] [oldbuffalo] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:26,296 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-11 09:46:26,557 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:46:26,558 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:46:27,069 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 09:46:27,070 [WARNING] [wingsetc.g:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 09:46:28,071 [INFO] [wingsetc.g:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 09:46:28,071 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:46:31,260 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:46:31,262 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-11 09:46:31,263 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.1-flash-lite'
+2026-12-11 09:46:31,263 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-11 09:46:31,644 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:46:31,644 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:46:33,240 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:46:33,241 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:33,241 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:33,242 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-11 09:46:33,542 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:46:33,542 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:46:42,379 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:46:42,381 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:42,381 [INFO] [boomerangs] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:42,381 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-11 09:46:42,689 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:46:42,690 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:46:43,393 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 09:46:43,394 [WARNING] [digbyspuba:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 09:46:44,395 [INFO] [digbyspuba:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 09:46:44,396 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:46:46,739 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:46:46,740 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-11 09:46:46,741 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.1-flash-lite'
+2026-12-11 09:46:46,741 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-11 09:46:47,421 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:46:47,422 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:46:49,045 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:46:49,047 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:49,047 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:49,047 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-11 09:46:50,246 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:46:50,246 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:46:58,357 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:46:58,359 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:58,360 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:46:58,360 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-11 09:47:01,302 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:01,303 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:15,600 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:15,601 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:15,601 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:15,601 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-11 09:47:15,935 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:15,935 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:19,642 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:19,643 [INFO] [brothersba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:19,644 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:19,644 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-11 09:47:21,013 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:21,013 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:22,054 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:22,059 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:22,060 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:22,060 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-11 09:47:22,704 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:22,705 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:23,615 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 09:47:23,616 [WARNING] [elmolinome:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 09:47:24,617 [INFO] [elmolinome:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 09:47:24,617 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:28,306 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:28,307 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-11 09:47:28,307 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.1-flash-lite'
+2026-12-11 09:47:28,307 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-11 09:47:30,789 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:30,789 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:36,877 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:36,879 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:36,879 [INFO] [lafiestabu] Extracted 9 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:36,879 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-11 09:47:46,601 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:46,601 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:47,426 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:47,428 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:47,428 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:47,428 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-11 09:47:47,669 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:47,669 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:48,430 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:48,431 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:48,431 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:48,432 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-11 09:47:48,825 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:48,826 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:49,692 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:49,694 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:49,694 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:49,694 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-11 09:47:50,109 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:50,110 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:52,534 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:52,535 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:52,536 [INFO] [nobleroman] Extracted 19 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:52,536 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-11 09:47:52,951 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 09:47:52,952 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 09:47:54,532 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 09:47:54,533 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:54,533 [INFO] [hunterspub] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 09:47:54,538 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-11 10:03:01,875 [INFO] Starting scraper run for 17 restaurants
+2026-12-11 10:03:01,876 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-11 10:03:02,117 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:03:02,126 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:03:07,370 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:03:07,377 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 10:03:07,377 [INFO] [oldbuffalo] Extracted 22 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 10:03:07,377 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-11 10:03:07,838 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:03:07,838 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:03:08,754 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:03:08,755 [WARNING] [wingsetc.g:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:03:09,756 [INFO] [wingsetc.g:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 10:03:09,756 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:03:14,346 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:03:14,347 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-11 10:03:14,347 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.1-flash-lite'
+2026-12-11 10:03:14,347 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-11 10:03:14,529 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:03:14,530 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:03:18,126 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:03:18,127 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 10:03:18,128 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 10:03:18,128 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-11 10:03:18,374 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:03:18,374 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:03:19,727 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:03:19,728 [WARNING] [boomerangs:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:03:20,728 [INFO] [boomerangs:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 10:03:20,729 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:03:53,147 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:03:53,148 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-11 10:03:53,148 [INFO] [boomerangs] Extracted 15 specials using model 'gemini-3.1-flash-lite'
+2026-12-11 10:03:53,148 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-11 10:03:53,406 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:03:53,406 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:01,094 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:04:01,096 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:01,096 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:01,096 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-11 10:04:01,377 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:04:01,378 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:03,157 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:04:03,159 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:03,159 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:03,159 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-11 10:04:04,545 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:04:04,545 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:12,314 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:04:12,316 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:12,317 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:12,317 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-11 10:04:15,931 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:04:15,931 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:18,491 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:04:18,493 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:18,493 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:18,493 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-11 10:04:18,702 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:04:18,703 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:20,105 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:04:20,106 [WARNING] [brothersba:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:04:21,107 [INFO] [brothersba:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 10:04:21,107 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:27,330 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:04:27,331 [INFO] [brothersba:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-11 10:04:27,331 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.1-flash-lite'
+2026-12-11 10:04:27,331 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-11 10:04:28,228 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:04:28,229 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:47,732 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:04:47,734 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:47,734 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 10:04:47,735 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-11 10:04:47,939 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:04:47,939 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:55,703 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:04:55,704 [WARNING] [elmolinome:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:04:56,705 [INFO] [elmolinome:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 10:04:56,706 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:56,955 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:04:56,956 [WARNING] [elmolinome:text] Model 'gemini-3.1-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:04:57,957 [INFO] [elmolinome:text] Trying model 'gemini-3.8-flash' (attempt 3/5)
+2026-12-11 10:04:57,957 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:04:59,293 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:04:59,294 [WARNING] [elmolinome:text] Model 'gemini-3.8-flash' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:05:00,295 [INFO] [elmolinome:text] Trying model 'gemini-3.6-flash' (attempt 4/5)
+2026-12-11 10:05:00,296 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:05:30,590 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.6-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:05:30,592 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.6-flash'
+2026-12-11 10:05:30,592 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.6-flash'
+2026-12-11 10:05:30,592 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-11 10:05:32,172 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:05:32,173 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:05:33,775 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:05:33,776 [WARNING] [lafiestabu:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:05:34,777 [INFO] [lafiestabu:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 10:05:34,777 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:05:35,152 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:05:35,153 [WARNING] [lafiestabu:text] Model 'gemini-3.1-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:05:36,154 [INFO] [lafiestabu:text] Trying model 'gemini-3.8-flash' (attempt 3/5)
+2026-12-11 10:05:36,155 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:05:37,936 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:05:37,937 [WARNING] [lafiestabu:text] Model 'gemini-3.8-flash' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:05:38,937 [INFO] [lafiestabu:text] Trying model 'gemini-3.6-flash' (attempt 4/5)
+2026-12-11 10:05:38,938 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:07:23,807 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.6-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:07:23,809 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.6-flash'
+2026-12-11 10:07:23,809 [INFO] [lafiestabu] Extracted 9 specials using model 'gemini-3.6-flash'
+2026-12-11 10:07:23,809 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-11 10:07:40,678 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:07:40,678 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:07:41,494 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:07:41,496 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 10:07:41,496 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 10:07:41,496 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-11 10:07:41,680 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:07:41,680 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:07:42,958 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:07:42,959 [WARNING] [mitchellsm:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:07:43,960 [INFO] [mitchellsm:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 10:07:43,960 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:07:45,266 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:07:45,267 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-11 10:07:45,267 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.1-flash-lite'
+2026-12-11 10:07:45,267 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-11 10:07:48,347 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:07:48,348 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:07:49,186 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:07:49,187 [WARNING] [chilisbara:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:07:50,188 [INFO] [chilisbara:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 10:07:50,189 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:07:51,584 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:07:51,586 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-11 10:07:51,586 [INFO] [chilisbara] Extracted 5 specials using model 'gemini-3.1-flash-lite'
+2026-12-11 10:07:51,586 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-11 10:07:51,875 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:07:51,876 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:07:54,287 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:07:54,289 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 10:07:54,289 [INFO] [nobleroman] Extracted 19 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 10:07:54,289 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-11 10:07:54,634 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 10:07:54,635 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:07:55,516 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 10:07:55,516 [WARNING] [hunterspub:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 10:07:56,517 [INFO] [hunterspub:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-11 10:07:56,518 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 10:08:00,722 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 10:08:00,723 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-11 10:08:00,723 [INFO] [hunterspub] Extracted 7 specials using model 'gemini-3.1-flash-lite'
+2026-12-11 10:08:00,725 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-11 12:10:02,186 [INFO] Starting scraper run for 17 restaurants
+2026-12-11 12:10:02,186 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-11 12:10:09,392 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:10:09,403 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:10:14,967 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:10:14,976 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:14,977 [INFO] [oldbuffalo] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:14,977 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-11 12:10:21,383 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:10:21,384 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:10:29,383 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:10:29,384 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:29,385 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:29,385 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-11 12:10:29,750 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:10:29,750 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:10:30,962 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:10:30,964 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:30,964 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:30,964 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-11 12:10:31,216 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:10:31,216 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:10:37,727 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:10:37,728 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:37,729 [INFO] [boomerangs] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:37,729 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-11 12:10:37,953 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:10:37,954 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:10:41,885 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:10:41,887 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:41,887 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:41,887 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-11 12:10:42,121 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:10:42,121 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:10:43,620 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:10:43,621 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:43,621 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:10:43,621 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-11 12:10:44,263 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:10:44,263 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:10:47,086 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-11 12:10:47,086 [WARNING] [thetap:image] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-11 12:10:48,087 [INFO] [thetap:image] Trying model 'gemini-3.5-flash' (attempt 2/5)
+2026-12-11 12:10:48,088 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:11:22,145 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:11:22,146 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash'
+2026-12-11 12:11:22,146 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash'
+2026-12-11 12:11:22,146 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-11 12:11:25,259 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:11:25,259 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:11:30,064 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:11:30,065 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:11:30,065 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:11:30,066 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-11 12:11:30,360 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:11:30,360 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:11:32,019 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:11:32,020 [INFO] [brothersba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:11:32,020 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:11:32,021 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-11 12:11:33,084 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:11:33,084 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:11:41,764 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:11:41,765 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:11:41,765 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:11:41,766 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-11 12:11:41,989 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:11:41,989 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:11:54,568 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:11:54,570 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:11:54,570 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:11:54,570 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-11 12:11:57,000 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:11:57,000 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:12:09,868 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:12:09,870 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:09,870 [INFO] [lafiestabu] Extracted 2 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:09,870 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-11 12:12:19,978 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:12:19,978 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:12:21,089 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:12:21,090 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:21,091 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:21,091 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-11 12:12:21,294 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:12:21,295 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:12:32,016 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:12:32,017 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:32,018 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:32,018 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-11 12:12:32,435 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:12:32,435 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:12:36,668 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:12:36,670 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:36,670 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:36,670 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-11 12:12:37,215 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:12:37,215 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:12:47,186 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:12:47,187 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:47,187 [INFO] [nobleroman] Extracted 15 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:47,188 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-11 12:12:47,536 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 12:12:47,536 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 12:12:53,555 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 12:12:53,556 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:53,556 [INFO] [hunterspub] Extracted 8 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 12:12:53,559 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-11 13:33:04,139 [INFO] Starting scraper run for 17 restaurants
+2026-12-11 13:33:04,140 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-11 13:33:04,374 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:04,382 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:07,965 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:07,973 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:07,973 [INFO] [oldbuffalo] Extracted 22 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:07,973 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-11 13:33:08,159 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:08,159 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:09,946 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:09,949 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:09,950 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:09,950 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-11 13:33:10,204 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:10,204 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:11,994 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:11,996 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:11,996 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:11,997 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-11 13:33:12,316 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:12,317 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:13,458 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:13,461 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:13,462 [INFO] [boomerangs] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:13,462 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-11 13:33:13,765 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:13,766 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:14,825 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:14,828 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:14,828 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:14,828 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-11 13:33:15,091 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:15,092 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:16,830 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:16,833 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:16,834 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:16,834 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-11 13:33:17,405 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:17,405 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:23,767 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:23,772 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:23,773 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:23,773 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-11 13:33:26,519 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:26,520 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:29,057 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:29,059 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:29,059 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:29,059 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-11 13:33:29,302 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:29,303 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:34,308 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:34,310 [INFO] [brothersba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:34,310 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:34,310 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-11 13:33:35,919 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:35,919 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:36,938 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:36,939 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:36,939 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:36,939 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-11 13:33:37,156 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:37,157 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:42,394 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:42,396 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:42,397 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:42,397 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-11 13:33:44,681 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:44,681 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:33:48,516 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:33:48,517 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:48,518 [INFO] [lafiestabu] Extracted 2 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:33:48,518 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-11 13:33:59,850 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:33:59,851 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:34:00,633 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:34:00,634 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:00,634 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:00,634 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-11 13:34:00,831 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:34:00,831 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:34:01,521 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:34:01,536 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:01,536 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:01,536 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-11 13:34:01,959 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:34:01,960 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:34:02,932 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:34:02,934 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:02,934 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:02,934 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-11 13:34:03,449 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:34:03,449 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:34:10,278 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:34:10,280 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:10,280 [INFO] [nobleroman] Extracted 19 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:10,280 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-11 13:34:11,399 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-11 13:34:11,399 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-11 13:34:13,327 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-11 13:34:13,328 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:13,329 [INFO] [hunterspub] Extracted 8 specials using model 'gemini-3.5-flash-lite'
+2026-12-11 13:34:13,351 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-12 02:44:03,944 [INFO] Starting scraper run for 17 restaurants
+2026-12-12 02:44:03,946 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-12 02:44:04,414 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 02:44:04,443 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 02:44:07,478 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 02:44:07,501 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:07,501 [INFO] [oldbuffalo] Extracted 22 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:07,502 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-12 02:44:07,709 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 02:44:07,710 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 02:44:08,919 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 02:44:08,922 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:08,922 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:08,923 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-12 02:44:09,406 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 02:44:09,406 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 02:44:10,805 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 02:44:10,808 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:10,808 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:10,809 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-12 02:44:11,352 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 02:44:11,352 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 02:44:12,412 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 02:44:12,416 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:12,416 [INFO] [boomerangs] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:12,417 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-12 02:44:12,728 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 02:44:12,729 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 02:44:13,966 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 02:44:13,969 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:13,969 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:13,970 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-12 02:44:14,201 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 02:44:14,202 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 02:44:15,661 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 02:44:15,664 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:15,665 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 02:44:15,665 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-12 02:44:51,196 [ERROR] [thetap] Failed for 'The Tap': HTTPSConnectionPool(host='thetapbeerbar.com', port=443): Read timed out.
+2026-12-12 02:44:51,198 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-12 02:44:51,211 [ERROR] download error: https://knickerbockersaloon.net/?page_id=66 _SafeHTTPSConnectionPool(host='knickerbockersaloon.net', port=443): Max retries exceeded with url: /?page_id=66 (Caused by NameResolutionError("_SafeHTTPSConnection(host='knickerbockersaloon.net', port=443): Failed to resolve 'knickerbockersaloon.net' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12 02:44:51,212 [WARNING] discarding data: None
+2026-12-12 02:44:51,213 [WARNING] [knickerboc] Empty raw text; skipping AI extraction
+2026-12-12 02:44:51,213 [INFO] [knickerboc] Extracted 0 specials using model 'none'
+2026-12-12 02:44:51,213 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-12 02:44:51,215 [ERROR] download error: https://www.brothersbar.com/westlafayette _SafeHTTPSConnectionPool(host='www.brothersbar.com', port=443): Max retries exceeded with url: /westlafayette (Caused by NameResolutionError("_SafeHTTPSConnection(host='www.brothersbar.com', port=443): Failed to resolve 'www.brothersbar.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12 02:44:51,215 [WARNING] discarding data: None
+2026-12-12 02:44:51,216 [WARNING] [brothersba] Empty raw text; skipping AI extraction
+2026-12-12 02:44:51,216 [INFO] [brothersba] Extracted 0 specials using model 'none'
+2026-12-12 02:44:51,216 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-12 02:44:51,218 [ERROR] download error: https://countrycafelafayettein.com/#specials _SafeHTTPSConnectionPool(host='countrycafelafayettein.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("_SafeHTTPSConnection(host='countrycafelafayettein.com', port=443): Failed to resolve 'countrycafelafayettein.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12 02:44:51,219 [WARNING] discarding data: None
+2026-12-12 02:44:51,219 [WARNING] [countrycaf] Empty raw text; skipping AI extraction
+2026-12-12 02:44:51,219 [INFO] [countrycaf] Extracted 0 specials using model 'none'
+2026-12-12 02:44:51,219 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-12 02:44:51,221 [ERROR] download error: https://elmolinomex.com/lafayette-el-molino-mexican-restaurant-and-cantina-happy-hours-specials _SafeHTTPSConnectionPool(host='elmolinomex.com', port=443): Max retries exceeded with url: /lafayette-el-molino-mexican-restaurant-and-cantina-happy-hours-specials (Caused by NameResolutionError("_SafeHTTPSConnection(host='elmolinomex.com', port=443): Failed to resolve 'elmolinomex.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12 02:44:51,222 [WARNING] discarding data: None
+2026-12-12 02:44:51,222 [WARNING] [elmolinome] Empty raw text; skipping AI extraction
+2026-12-12 02:44:51,222 [INFO] [elmolinome] Extracted 0 specials using model 'none'
+2026-12-12 02:44:51,223 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-12 02:44:51,225 [ERROR] [lafiestabu] Failed for 'La Fiesta Burrito': HTTPSConnectionPool(host='lafiestaburrito.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/04/LFB-Menus-One-Page_v20.pdf (Caused by NameResolutionError("HTTPSConnection(host='lafiestaburrito.net', port=443): Failed to resolve 'lafiestaburrito.net' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12 02:44:51,226 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-12 02:49:22,105 [ERROR] [peoplesbre] Failed for 'People's Brewing Co.': Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://peoplesbrew.com/taproom/", waiting until "networkidle"
+
+2026-12-12 02:49:22,106 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-12 02:50:21,886 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None)': /lafayette-mitchell-s-mex-happy-hours-specials
+2026-12-12 02:50:21,888 [ERROR] download error: https://mitchellsmex.com/lafayette-mitchell-s-mex-happy-hours-specials _SafeHTTPSConnectionPool(host='mitchellsmex.com', port=443): Max retries exceeded with url: /lafayette-mitchell-s-mex-happy-hours-specials (Caused by NameResolutionError("_SafeHTTPSConnection(host='mitchellsmex.com', port=443): Failed to resolve 'mitchellsmex.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12 02:50:21,889 [WARNING] discarding data: None
+2026-12-12 02:50:21,889 [WARNING] [mitchellsm] Empty raw text; skipping AI extraction
+2026-12-12 02:50:21,889 [INFO] [mitchellsm] Extracted 0 specials using model 'none'
+2026-12-12 02:50:21,889 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-12 02:50:21,891 [ERROR] download error: https://www.chilis.com/locations/us/indiana/lafayette/lafayette-in?utm_source=google&utm_medium=local&utm_campaign=Chilis _SafeHTTPSConnectionPool(host='www.chilis.com', port=443): Max retries exceeded with url: /locations/us/indiana/lafayette/lafayette-in?utm_source=google&utm_medium=local&utm_campaign=Chilis (Caused by NameResolutionError("_SafeHTTPSConnection(host='www.chilis.com', port=443): Failed to resolve 'www.chilis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12 02:50:21,892 [WARNING] discarding data: None
+2026-12-12 02:50:21,892 [WARNING] [chilisbara] Empty raw text; skipping AI extraction
+2026-12-12 02:50:21,892 [INFO] [chilisbara] Extracted 0 specials using model 'none'
+2026-12-12 02:50:21,893 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-12 02:50:21,894 [ERROR] download error: https://www.nrpizzapub.com/daily-specials _SafeHTTPSConnectionPool(host='www.nrpizzapub.com', port=443): Max retries exceeded with url: /daily-specials (Caused by NameResolutionError("_SafeHTTPSConnection(host='www.nrpizzapub.com', port=443): Failed to resolve 'www.nrpizzapub.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12 02:50:21,895 [WARNING] discarding data: None
+2026-12-12 02:50:21,895 [WARNING] [nobleroman] Empty raw text; skipping AI extraction
+2026-12-12 02:50:21,895 [INFO] [nobleroman] Extracted 0 specials using model 'none'
+2026-12-12 02:50:21,896 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-12 02:50:21,897 [ERROR] download error: https://www.huntersportsbar.com/ _SafeHTTPSConnectionPool(host='www.huntersportsbar.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("_SafeHTTPSConnection(host='www.huntersportsbar.com', port=443): Failed to resolve 'www.huntersportsbar.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-12 02:50:21,898 [WARNING] discarding data: None
+2026-12-12 02:50:21,898 [WARNING] [hunterspub] Empty raw text; skipping AI extraction
+2026-12-12 02:50:21,899 [INFO] [hunterspub] Extracted 0 specials using model 'none'
+2026-12-12 02:50:21,901 [INFO] Scraper run finished. Wrote 14 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-12 09:09:32,121 [INFO] Starting scraper run for 17 restaurants
+2026-12-12 09:09:32,122 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-12 09:09:32,358 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:32,367 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:36,459 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:09:36,467 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:36,468 [INFO] [oldbuffalo] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:36,468 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-12 09:09:36,618 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:36,619 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:37,177 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-12 09:09:37,178 [WARNING] [wingsetc.g:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-12 09:09:38,179 [INFO] [wingsetc.g:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-12 09:09:38,179 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:40,765 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:09:40,766 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-12 09:09:40,766 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.1-flash-lite'
+2026-12-12 09:09:40,767 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-12 09:09:41,139 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:41,140 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:42,624 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:09:42,626 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:42,626 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:42,626 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-12 09:09:42,904 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:42,904 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:44,230 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:09:44,231 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:44,232 [INFO] [boomerangs] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:44,232 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-12 09:09:44,473 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:44,473 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:45,921 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:09:45,922 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:45,923 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:45,923 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-12 09:09:46,627 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:46,628 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:48,260 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:09:48,262 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:48,262 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:48,262 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-12 09:09:49,065 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:49,066 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:51,103 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:09:51,105 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:51,105 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:51,105 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-12 09:09:53,761 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:53,761 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:54,799 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:09:54,800 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:54,800 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:09:54,801 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-12 09:09:55,054 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:55,054 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:56,095 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-12 09:09:56,096 [WARNING] [brothersba:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-12 09:09:57,097 [INFO] [brothersba:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-12 09:09:57,097 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:09:58,383 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:09:58,384 [INFO] [brothersba:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-12 09:09:58,385 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.1-flash-lite'
+2026-12-12 09:09:58,385 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-12 09:09:59,801 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:09:59,801 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:00,237 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-12 09:10:00,237 [WARNING] [countrycaf:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-12 09:10:01,239 [INFO] [countrycaf:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-12 09:10:01,239 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:02,159 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:10:02,160 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-12 09:10:02,160 [INFO] [countrycaf] Extracted 1 specials using model 'gemini-3.1-flash-lite'
+2026-12-12 09:10:02,160 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-12 09:10:02,443 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:10:02,444 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:06,614 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:10:06,615 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:06,615 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:06,616 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-12 09:10:08,579 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:10:08,580 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:10,090 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:10:10,091 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:10,092 [INFO] [lafiestabu] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:10,092 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-12 09:10:19,434 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:10:19,435 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:20,179 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-12 09:10:20,180 [WARNING] [peoplesbre:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-12 09:10:21,181 [INFO] [peoplesbre:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-12 09:10:21,182 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:31,693 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:10:31,694 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-12 09:10:31,695 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.1-flash-lite'
+2026-12-12 09:10:31,695 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-12 09:10:31,902 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:10:31,903 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:32,826 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:10:32,827 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:32,828 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:32,828 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-12 09:10:33,301 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:10:33,301 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:34,224 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:10:34,226 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:34,226 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:34,226 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-12 09:10:34,582 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:10:34,583 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:37,191 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:10:37,192 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:37,193 [INFO] [nobleroman] Extracted 19 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:37,193 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-12 09:10:37,499 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-12 09:10:37,499 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-12 09:10:39,143 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-12 09:10:39,144 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:39,144 [INFO] [hunterspub] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-12 09:10:39,147 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-13 02:38:59,889 [INFO] Starting scraper run for 17 restaurants
+2026-12-13 02:38:59,890 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-13 02:39:00,216 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-13 02:39:00,231 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-13 02:39:02,679 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 02:39:02,775 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-13 02:39:02,775 [INFO] [oldbuffalo] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-13 02:39:02,775 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-13 02:39:02,964 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-13 02:39:02,964 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-13 02:39:59,833 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 02:39:59,894 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-13 02:39:59,894 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-13 02:39:59,895 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-13 02:40:16,125 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-13 02:40:16,125 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-13 02:40:16,171 [ERROR] [waltspub&g:text] Model 'gemini-3.5-flash-lite' failed with non-transient error: [Errno 11001] getaddrinfo failed
+2026-12-13 02:40:16,172 [ERROR] [waltspub&g] Failed for 'Walt's Pub & Grill': [Errno 11001] getaddrinfo failed
+2026-12-13 02:40:16,172 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-13 02:40:16,174 [ERROR] download error: https://www.boomerangssocial.com/special _SafeHTTPSConnectionPool(host='www.boomerangssocial.com', port=443): Max retries exceeded with url: /special (Caused by NameResolutionError("_SafeHTTPSConnection(host='www.boomerangssocial.com', port=443): Failed to resolve 'www.boomerangssocial.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-13 02:40:16,174 [WARNING] discarding data: None
+2026-12-13 02:40:16,175 [WARNING] [boomerangs] Empty raw text; skipping AI extraction
+2026-12-13 02:40:16,175 [INFO] [boomerangs] Extracted 0 specials using model 'none'
+2026-12-13 02:40:16,175 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-13 02:40:16,177 [ERROR] download error: https://www.digbyspub.com/lafayette-digby-s-pub-and-patio-happy-hours-specials _SafeHTTPSConnectionPool(host='www.digbyspub.com', port=443): Max retries exceeded with url: /lafayette-digby-s-pub-and-patio-happy-hours-specials (Caused by NameResolutionError("_SafeHTTPSConnection(host='www.digbyspub.com', port=443): Failed to resolve 'www.digbyspub.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-13 02:40:16,178 [WARNING] discarding data: None
+2026-12-13 02:40:16,178 [WARNING] [digbyspuba] Empty raw text; skipping AI extraction
+2026-12-13 02:40:16,178 [INFO] [digbyspuba] Extracted 0 specials using model 'none'
+2026-12-13 02:40:16,178 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-13 02:40:16,180 [ERROR] download error: https://burtsplacelafayette.com/lafayette-burt-s-place-happy-hours-specials _SafeHTTPSConnectionPool(host='burtsplacelafayette.com', port=443): Max retries exceeded with url: /lafayette-burt-s-place-happy-hours-specials (Caused by NameResolutionError("_SafeHTTPSConnection(host='burtsplacelafayette.com', port=443): Failed to resolve 'burtsplacelafayette.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-13 02:40:16,181 [WARNING] discarding data: None
+2026-12-13 02:40:16,181 [WARNING] [burtsplace] Empty raw text; skipping AI extraction
+2026-12-13 02:40:16,182 [INFO] [burtsplace] Extracted 0 specials using model 'none'
+2026-12-13 02:40:16,182 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-13 02:40:16,189 [ERROR] [thetap] Failed for 'The Tap': HTTPSConnectionPool(host='thetapbeerbar.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/Bold-Daily-Specials-Poster.png (Caused by NameResolutionError("HTTPSConnection(host='thetapbeerbar.com', port=443): Failed to resolve 'thetapbeerbar.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-13 02:40:16,189 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-13 02:40:16,191 [ERROR] download error: https://knickerbockersaloon.net/?page_id=66 _SafeHTTPSConnectionPool(host='knickerbockersaloon.net', port=443): Max retries exceeded with url: /?page_id=66 (Caused by NameResolutionError("_SafeHTTPSConnection(host='knickerbockersaloon.net', port=443): Failed to resolve 'knickerbockersaloon.net' ([Errno 11001] getaddrinfo failed)"))
+2026-12-13 02:40:16,191 [WARNING] discarding data: None
+2026-12-13 02:40:16,192 [WARNING] [knickerboc] Empty raw text; skipping AI extraction
+2026-12-13 02:40:16,192 [INFO] [knickerboc] Extracted 0 specials using model 'none'
+2026-12-13 02:40:16,192 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-13 02:40:16,194 [ERROR] download error: https://www.brothersbar.com/westlafayette _SafeHTTPSConnectionPool(host='www.brothersbar.com', port=443): Max retries exceeded with url: /westlafayette (Caused by NameResolutionError("_SafeHTTPSConnection(host='www.brothersbar.com', port=443): Failed to resolve 'www.brothersbar.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-13 02:40:16,195 [WARNING] discarding data: None
+2026-12-13 02:40:16,195 [WARNING] [brothersba] Empty raw text; skipping AI extraction
+2026-12-13 02:40:16,195 [INFO] [brothersba] Extracted 0 specials using model 'none'
+2026-12-13 02:40:16,196 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-13 02:40:16,197 [ERROR] download error: https://countrycafelafayettein.com/#specials _SafeHTTPSConnectionPool(host='countrycafelafayettein.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("_SafeHTTPSConnection(host='countrycafelafayettein.com', port=443): Failed to resolve 'countrycafelafayettein.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-13 02:40:16,198 [WARNING] discarding data: None
+2026-12-13 02:40:16,198 [WARNING] [countrycaf] Empty raw text; skipping AI extraction
+2026-12-13 02:40:16,198 [INFO] [countrycaf] Extracted 0 specials using model 'none'
+2026-12-13 02:40:16,199 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-13 02:40:16,200 [ERROR] download error: https://elmolinomex.com/lafayette-el-molino-mexican-restaurant-and-cantina-happy-hours-specials _SafeHTTPSConnectionPool(host='elmolinomex.com', port=443): Max retries exceeded with url: /lafayette-el-molino-mexican-restaurant-and-cantina-happy-hours-specials (Caused by NameResolutionError("_SafeHTTPSConnection(host='elmolinomex.com', port=443): Failed to resolve 'elmolinomex.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-13 02:40:16,201 [WARNING] discarding data: None
+2026-12-13 02:40:16,201 [WARNING] [elmolinome] Empty raw text; skipping AI extraction
+2026-12-13 02:40:16,202 [INFO] [elmolinome] Extracted 0 specials using model 'none'
+2026-12-13 02:40:16,202 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-13 02:40:16,205 [ERROR] [lafiestabu] Failed for 'La Fiesta Burrito': HTTPSConnectionPool(host='lafiestaburrito.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/04/LFB-Menus-One-Page_v20.pdf (Caused by NameResolutionError("HTTPSConnection(host='lafiestaburrito.net', port=443): Failed to resolve 'lafiestaburrito.net' ([Errno 11001] getaddrinfo failed)"))
+2026-12-13 02:40:16,205 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-13 02:45:16,404 [ERROR] [peoplesbre] Failed for 'People's Brewing Co.': Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://peoplesbrew.com/taproom/", waiting until "networkidle"
+
+2026-12-13 02:45:16,404 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-13 02:45:45,341 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-13 02:45:45,342 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-13 02:45:45,974 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 02:45:45,977 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-13 02:45:45,977 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-13 02:45:45,978 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-13 02:45:46,560 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-13 02:45:46,561 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-13 02:45:47,400 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 02:45:47,403 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-13 02:45:47,404 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-13 02:45:47,404 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-13 02:45:47,953 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-13 02:45:47,954 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-13 02:45:50,199 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 02:45:50,202 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-13 02:45:50,202 [INFO] [nobleroman] Extracted 15 specials using model 'gemini-3.5-flash-lite'
+2026-12-13 02:45:50,203 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-13 02:45:50,793 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-13 02:45:50,794 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-13 02:45:52,236 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 02:45:52,238 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-13 02:45:52,239 [INFO] [hunterspub] Extracted 8 specials using model 'gemini-3.5-flash-lite'
+2026-12-13 02:45:52,242 [INFO] Scraper run finished. Wrote 13 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-14 02:41:23,567 [INFO] Starting scraper run for 17 restaurants
+2026-12-14 02:41:23,568 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-14 02:41:23,872 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:23,888 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:25,023 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 02:41:25,024 [WARNING] [oldbuffalo:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 02:41:26,024 [INFO] [oldbuffalo:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-14 02:41:26,025 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:29,350 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:29,364 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-14 02:41:29,364 [INFO] [oldbuffalo] Extracted 22 specials using model 'gemini-3.1-flash-lite'
+2026-12-14 02:41:29,365 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-14 02:41:29,591 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:29,591 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:30,779 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:30,780 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:30,781 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:30,781 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-14 02:41:31,417 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:31,417 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:32,614 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:32,616 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:32,616 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:32,616 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-14 02:41:33,107 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:33,107 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:34,294 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:34,296 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:34,296 [INFO] [boomerangs] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:34,296 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-14 02:41:34,598 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:34,598 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:36,123 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:36,125 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:36,125 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:36,126 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-14 02:41:36,427 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:36,428 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:37,281 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 02:41:37,282 [WARNING] [burtsplace:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 02:41:38,282 [INFO] [burtsplace:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-14 02:41:38,283 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:39,579 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:39,580 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-14 02:41:39,580 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.1-flash-lite'
+2026-12-14 02:41:39,580 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-14 02:41:40,360 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:40,361 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:42,906 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:42,909 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:42,909 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:42,909 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-14 02:41:45,718 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:45,718 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:46,197 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 02:41:46,198 [WARNING] [knickerboc:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 02:41:47,199 [INFO] [knickerboc:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-14 02:41:47,199 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:49,097 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:49,099 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-14 02:41:49,099 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.1-flash-lite'
+2026-12-14 02:41:49,099 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-14 02:41:49,522 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:49,522 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:50,915 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:50,917 [INFO] [brothersba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:50,917 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:50,918 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-14 02:41:52,720 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:52,721 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:53,531 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:53,533 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:53,533 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:53,533 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-14 02:41:53,815 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:41:53,815 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:41:56,545 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:41:56,547 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:56,547 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:41:56,547 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-14 02:42:00,578 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:42:00,578 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:42:01,749 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:42:01,750 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:01,750 [INFO] [lafiestabu] Extracted 2 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:01,751 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-14 02:42:12,847 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:42:12,848 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:42:13,505 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:42:13,506 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:13,506 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:13,506 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-14 02:42:13,754 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:42:13,755 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:42:14,346 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:42:14,348 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:14,348 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:14,348 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-14 02:42:14,917 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:42:14,917 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:42:15,701 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:42:15,702 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:15,702 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:15,703 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-14 02:42:16,112 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:42:16,113 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:42:18,365 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:42:18,367 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:18,367 [INFO] [nobleroman] Extracted 19 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:18,367 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-14 02:42:18,767 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 02:42:18,768 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 02:42:20,633 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 02:42:20,634 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:20,634 [INFO] [hunterspub] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 02:42:20,637 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-14 09:54:43,649 [INFO] Starting scraper run for 17 restaurants
+2026-12-14 09:54:43,650 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-14 09:54:43,953 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:54:43,961 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:54:44,677 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 09:54:44,678 [WARNING] [oldbuffalo:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 09:54:45,679 [INFO] [oldbuffalo:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-14 09:54:45,679 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:54:50,966 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:54:50,974 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-14 09:54:50,975 [INFO] [oldbuffalo] Extracted 21 specials using model 'gemini-3.1-flash-lite'
+2026-12-14 09:54:50,975 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-14 09:54:51,542 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:54:51,543 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:54:52,777 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 09:54:52,778 [WARNING] [wingsetc.g:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 09:54:53,779 [INFO] [wingsetc.g:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-14 09:54:53,779 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:54:55,070 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:54:55,071 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-14 09:54:55,072 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.1-flash-lite'
+2026-12-14 09:54:55,072 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-14 09:54:55,639 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:54:55,640 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:55:03,680 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:55:03,681 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:03,681 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:03,681 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-14 09:55:03,899 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:55:03,899 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:55:05,123 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:55:05,124 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:05,125 [INFO] [boomerangs] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:05,125 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-14 09:55:05,362 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:55:05,362 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:55:06,366 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 09:55:06,367 [WARNING] [digbyspuba:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 09:55:07,367 [INFO] [digbyspuba:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-14 09:55:07,368 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:55:10,139 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:55:10,141 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-14 09:55:10,141 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.1-flash-lite'
+2026-12-14 09:55:10,141 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-14 09:55:10,343 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:55:10,344 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:55:11,763 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:55:11,764 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:11,764 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:11,765 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-14 09:55:12,250 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:55:12,251 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:55:15,708 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:55:15,709 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:15,709 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:15,710 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-14 09:55:19,149 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:55:19,149 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:55:20,535 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:55:20,536 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:20,536 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:55:20,537 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-14 09:55:20,861 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:55:20,861 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:55:21,554 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 09:55:21,555 [WARNING] [brothersba:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 09:55:22,555 [INFO] [brothersba:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-14 09:55:22,556 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:55:29,052 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 09:55:29,053 [WARNING] [brothersba:text] Model 'gemini-3.1-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 09:55:30,053 [INFO] [brothersba:text] Trying model 'gemini-3.8-flash' (attempt 3/5)
+2026-12-14 09:55:30,054 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:17,531 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:59:17,533 [INFO] [brothersba:text] Succeeded using model 'gemini-3.8-flash'
+2026-12-14 09:59:17,533 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.8-flash'
+2026-12-14 09:59:17,533 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-14 09:59:19,285 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:59:19,286 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:20,327 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:59:20,380 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:20,380 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:20,381 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-14 09:59:20,758 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:59:20,758 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:21,693 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 09:59:21,694 [WARNING] [elmolinome:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 09:59:22,695 [INFO] [elmolinome:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-14 09:59:22,695 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:25,954 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:59:25,956 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-14 09:59:25,956 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.1-flash-lite'
+2026-12-14 09:59:25,956 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-14 09:59:27,736 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:59:27,736 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:28,753 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:59:28,754 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:28,754 [INFO] [lafiestabu] Extracted 2 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:28,755 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-14 09:59:37,815 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:59:37,815 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:38,809 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:59:38,811 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:38,811 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:38,811 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-14 09:59:39,048 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:59:39,048 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:40,239 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:59:40,241 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:40,241 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:40,241 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-14 09:59:40,675 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:59:40,676 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:41,954 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:59:41,956 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:41,956 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:41,956 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-14 09:59:42,365 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:59:42,365 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:44,045 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:59:44,047 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:44,047 [INFO] [nobleroman] Extracted 15 specials using model 'gemini-3.5-flash-lite'
+2026-12-14 09:59:44,047 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-14 09:59:44,403 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-14 09:59:44,404 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:45,429 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-14 09:59:45,430 [WARNING] [hunterspub:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-14 09:59:46,430 [INFO] [hunterspub:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-14 09:59:46,431 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-14 09:59:49,081 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-14 09:59:49,082 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-14 09:59:49,082 [INFO] [hunterspub] Extracted 8 specials using model 'gemini-3.1-flash-lite'
+2026-12-14 09:59:49,085 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-15 01:38:30,799 [INFO] Starting scraper run for 17 restaurants
+2026-12-15 01:38:30,800 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-15 01:38:35,981 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:38:36,048 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:38:40,089 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:38:40,157 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:38:40,157 [INFO] [oldbuffalo] Extracted 22 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:38:40,157 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-15 01:38:40,340 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:38:40,340 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:38:44,676 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:38:44,677 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:38:44,677 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:38:44,677 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-15 01:38:45,237 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:38:45,238 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:38:46,376 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:38:46,378 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:38:46,378 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:38:46,378 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-15 01:38:46,677 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:38:46,677 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:38:47,329 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-15 01:38:47,330 [WARNING] [boomerangs:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-15 01:38:48,330 [INFO] [boomerangs:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-15 01:38:48,331 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:38:51,857 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:38:51,858 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-15 01:38:51,858 [INFO] [boomerangs] Extracted 15 specials using model 'gemini-3.1-flash-lite'
+2026-12-15 01:38:51,858 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-15 01:38:52,080 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:38:52,080 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:38:52,694 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-15 01:38:52,695 [WARNING] [digbyspuba:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-15 01:38:53,695 [INFO] [digbyspuba:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-15 01:38:53,695 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:38:55,633 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:38:55,635 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-15 01:38:55,635 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.1-flash-lite'
+2026-12-15 01:38:55,635 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-15 01:38:55,879 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:38:55,879 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:38:58,867 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:38:58,868 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:38:58,869 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:38:58,869 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-15 01:38:59,433 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:38:59,434 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:04,156 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:04,158 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:04,158 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:04,158 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-15 01:39:07,595 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:07,596 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:08,949 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:08,951 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:08,951 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:08,951 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-15 01:39:09,231 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:09,232 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:13,032 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:13,033 [INFO] [brothersba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:13,034 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:13,034 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-15 01:39:14,384 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:14,385 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:16,673 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:16,674 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:16,675 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:16,675 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-15 01:39:16,869 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:16,869 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:17,569 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-15 01:39:17,570 [WARNING] [elmolinome:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-15 01:39:18,571 [INFO] [elmolinome:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-15 01:39:18,572 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:21,923 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:21,925 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-15 01:39:21,925 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.1-flash-lite'
+2026-12-15 01:39:21,925 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-15 01:39:21,988 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:21,989 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:24,658 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:24,660 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:24,660 [INFO] [lafiestabu] Extracted 9 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:24,660 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-15 01:39:37,128 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:37,129 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:37,806 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:37,807 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:37,807 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:37,807 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-15 01:39:38,303 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:38,303 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:40,773 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:40,775 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:40,775 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:40,775 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-15 01:39:41,214 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:41,215 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:47,111 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:47,113 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:47,113 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:47,113 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-15 01:39:47,479 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:47,479 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:54,574 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:54,575 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:54,575 [INFO] [nobleroman] Extracted 19 specials using model 'gemini-3.5-flash-lite'
+2026-12-15 01:39:54,575 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-15 01:39:54,879 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-15 01:39:54,879 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:56,064 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-15 01:39:56,064 [WARNING] [hunterspub:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-15 01:39:57,065 [INFO] [hunterspub:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-15 01:39:57,066 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-15 01:39:58,566 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-15 01:39:58,568 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-15 01:39:58,568 [INFO] [hunterspub] Extracted 8 specials using model 'gemini-3.1-flash-lite'
+2026-12-15 01:39:58,570 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-18 01:37:34,063 [INFO] Starting scraper run for 17 restaurants
+2026-12-18 01:37:34,079 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-18 01:37:34,491 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:37:34,508 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:37:39,017 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:37:39,053 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:39,053 [INFO] [oldbuffalo] Extracted 22 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:39,053 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-18 01:37:39,259 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:37:39,259 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:37:39,542 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-18 01:37:39,544 [WARNING] [wingsetc.g:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-18 01:37:40,544 [INFO] [wingsetc.g:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-18 01:37:40,545 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:37:41,745 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:37:41,746 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-18 01:37:41,746 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.1-flash-lite'
+2026-12-18 01:37:41,746 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-18 01:37:42,328 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:37:42,329 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:37:44,650 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:37:44,651 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:44,652 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:44,652 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-18 01:37:44,912 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:37:44,912 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:37:47,503 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:37:47,504 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:47,504 [INFO] [boomerangs] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:47,505 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-18 01:37:47,723 [INFO] Redirecting https://www.digbyspub.com/lafayette-digby-s-pub-and-patio-happy-hours-specials -> https://digbyspub.com/lafayette-digby-s-pub-and-patio-happy-hours-specials
+2026-12-18 01:37:47,933 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:37:47,934 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:37:52,004 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:37:52,005 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:52,005 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:52,005 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-18 01:37:52,274 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:37:52,274 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:37:55,100 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:37:55,101 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:55,101 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:55,101 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-18 01:37:55,663 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:37:55,663 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:37:58,676 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:37:58,679 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:58,679 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:37:58,679 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-18 01:37:59,211 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:37:59,212 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:01,130 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:01,131 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:01,132 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:01,132 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-18 01:38:01,514 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:38:01,515 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:03,233 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:03,235 [INFO] [brothersba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:03,235 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:03,236 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-18 01:38:04,967 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:38:04,968 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:06,555 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:06,556 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:06,556 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:06,557 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-18 01:38:06,848 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:38:06,848 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:10,907 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:10,909 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:10,909 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:10,909 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-18 01:38:13,019 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:38:13,019 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:14,217 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:14,219 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:14,219 [INFO] [lafiestabu] Extracted 2 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:14,219 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-18 01:38:28,189 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:38:28,189 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:28,895 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:28,896 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:28,897 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:28,897 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-18 01:38:29,134 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:38:29,135 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:30,819 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:30,821 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:30,821 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:30,821 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-18 01:38:31,281 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:38:31,282 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:32,283 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:32,285 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:32,285 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:32,285 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-18 01:38:32,579 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:38:32,579 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:36,599 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:36,602 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:36,603 [INFO] [nobleroman] Extracted 19 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:36,604 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-18 01:38:37,381 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-18 01:38:37,382 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-18 01:38:38,565 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-18 01:38:38,570 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:38,571 [INFO] [hunterspub] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-18 01:38:38,582 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-21 01:33:01,751 [INFO] Starting scraper run for 17 restaurants
+2026-12-21 01:33:01,756 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-21 01:33:02,086 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:02,102 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:06,036 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:06,049 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:06,050 [INFO] [oldbuffalo] Extracted 22 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:06,050 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-21 01:33:06,236 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:06,236 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:07,458 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:07,459 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:07,459 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:07,459 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-21 01:33:08,083 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:08,084 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:09,076 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:09,078 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:09,078 [INFO] [waltspub&g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:09,078 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-21 01:33:09,381 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:09,381 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:10,364 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:10,365 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:10,365 [INFO] [boomerangs] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:10,365 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-21 01:33:10,569 [INFO] Redirecting https://www.digbyspub.com/lafayette-digby-s-pub-and-patio-happy-hours-specials -> https://digbyspub.com/lafayette-digby-s-pub-and-patio-happy-hours-specials
+2026-12-21 01:33:10,747 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:10,748 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:12,021 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:12,022 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:12,022 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:12,022 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-21 01:33:12,273 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:12,273 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:13,350 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:13,351 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:13,352 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:13,352 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-21 01:33:13,903 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:13,903 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:16,288 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:16,290 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:16,290 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:16,290 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-21 01:33:16,877 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:16,878 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:18,000 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:18,001 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:18,001 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:18,001 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-21 01:33:18,292 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:18,293 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:19,514 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:19,516 [INFO] [brothersba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:19,516 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:19,516 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-21 01:33:21,169 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:21,170 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:21,724 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:21,726 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:21,726 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:21,726 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-21 01:33:22,022 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:22,022 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:24,593 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:24,595 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:24,595 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:24,595 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-21 01:33:26,592 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:26,592 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:28,050 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:28,052 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:28,052 [INFO] [lafiestabu] Extracted 9 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:28,052 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-21 01:33:39,324 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:39,326 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:39,904 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:39,905 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:39,905 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:39,906 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-21 01:33:40,143 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:40,143 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:40,723 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:40,725 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:40,725 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:40,725 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-21 01:33:41,143 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:41,143 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:42,034 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:42,037 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:42,037 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 01:33:42,037 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-21 01:33:42,341 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:42,342 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:42,398 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-21 01:33:42,399 [WARNING] [nobleroman:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 21.308954509s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21s'}]}}
+2026-12-21 01:33:43,400 [INFO] [nobleroman:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-21 01:33:43,401 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:45,489 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:45,490 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-21 01:33:45,490 [INFO] [nobleroman] Extracted 19 specials using model 'gemini-3.1-flash-lite'
+2026-12-21 01:33:45,491 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-21 01:33:45,849 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 01:33:45,849 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:45,946 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-12-21 01:33:45,947 [WARNING] [hunterspub:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 17.763331306s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '17s'}]}}
+2026-12-21 01:33:43,269 [INFO] [hunterspub:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-21 01:33:43,270 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 01:33:44,545 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 01:33:44,547 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-21 01:33:44,547 [INFO] [hunterspub] Extracted 7 specials using model 'gemini-3.1-flash-lite'
+2026-12-21 01:33:44,550 [INFO] Scraper run finished. Wrote 17 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-21 15:29:06,798 [INFO] Starting scraper run for 1 restaurants
+2026-12-21 15:29:06,799 [INFO] Processing 'Brick and Morter Pub' (slug=brickandmo, source_type=static_html)
+2026-12-21 15:29:10,971 [INFO] [brickandmo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 15:29:10,982 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 15:29:13,244 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 15:29:13,264 [INFO] [brickandmo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 15:29:13,264 [INFO] [brickandmo] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 15:29:13,265 [INFO] Scraper run finished. Wrote 1 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-21 15:30:16,062 [INFO] Starting scraper run for 1 restaurants
+2026-12-21 15:30:16,062 [INFO] Processing 'Brick and Morter Pub' (slug=brickandmo, source_type=static_html)
+2026-12-21 15:30:24,877 [INFO] [brickandmo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 15:30:24,885 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 15:30:30,573 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 15:30:30,581 [INFO] [brickandmo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 15:30:30,582 [INFO] [brickandmo] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 15:30:30,583 [INFO] Scraper run finished. Wrote 1 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-21 15:34:18,977 [INFO] Starting scraper run for 1 restaurants
+2026-12-21 15:34:18,977 [INFO] Processing 'Brick and Mortar Pub' (slug=brickandmo, source_type=dynamic_js)
+2026-12-21 15:34:39,349 [INFO] [brickandmo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 15:34:39,357 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 15:34:42,323 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 15:34:42,336 [INFO] [brickandmo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 15:34:42,337 [INFO] [brickandmo] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 15:34:42,338 [INFO] Scraper run finished. Wrote 1 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-21 15:35:17,928 [INFO] Starting scraper run for 1 restaurants
+2026-12-21 15:35:17,929 [INFO] Processing 'Brick and Mortar Pub' (slug=brickandmo, source_type=static_html)
+2026-12-21 15:35:22,621 [INFO] [brickandmo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 15:35:22,629 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 15:35:25,188 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 15:35:25,196 [INFO] [brickandmo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 15:35:25,196 [INFO] [brickandmo] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 15:35:25,198 [INFO] Scraper run finished. Wrote 1 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-21 16:00:38,072 [INFO] Starting scraper run for 1 restaurants
+2026-12-21 16:00:38,072 [INFO] Processing 'Brick and Mortar Pub' (slug=brickandmo, source_type=menu_tab_js)
+2026-12-21 16:00:46,586 [INFO] [brickandmo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 16:00:46,594 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 16:00:49,281 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 16:00:49,303 [INFO] [brickandmo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 16:00:49,304 [INFO] [brickandmo] Extracted 4 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 16:00:49,305 [INFO] Scraper run finished. Wrote 1 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-21 16:15:03,671 [INFO] Starting scraper run for 1 restaurants
+2026-12-21 16:15:03,672 [INFO] Processing 'The Blue Moose' (slug=thebluemoo, source_type=static_html)
+2026-12-21 16:15:04,866 [WARNING] discarding data: None
+2026-12-21 16:15:04,867 [WARNING] [thebluemoo] Empty raw text; skipping AI extraction
+2026-12-21 16:15:04,867 [INFO] [thebluemoo] Extracted 0 specials using model 'none'
+2026-12-21 16:15:04,868 [INFO] Scraper run finished. Wrote 1 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-21 16:15:33,790 [INFO] Starting scraper run for 1 restaurants
+2026-12-21 16:15:33,790 [INFO] Processing 'The Blue Moose' (slug=thebluemoo, source_type=dynamic_js)
+2026-12-21 16:15:40,250 [INFO] [thebluemoo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 16:15:40,258 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 16:15:45,334 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 16:15:45,342 [INFO] [thebluemoo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-21 16:15:45,343 [INFO] [thebluemoo] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-21 16:15:45,344 [INFO] Scraper run finished. Wrote 1 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-21 16:19:55,756 [INFO] Starting scraper run for 1 restaurants
+2026-12-21 16:19:55,757 [INFO] Processing 'The Blue Moose' (slug=thebluemoo, source_type=square_specials_js)
+2026-12-21 16:20:00,444 [INFO] Found 6 Square specials links on https://www.thebluemoose.co/specials
+2026-12-21 16:20:17,400 [INFO] [thebluemoo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-21 16:20:17,408 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 16:20:18,869 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-21 16:20:18,870 [WARNING] [thebluemoo:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-21 16:20:19,870 [INFO] [thebluemoo:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-21 16:20:19,871 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-21 16:20:22,730 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-21 16:20:22,738 [INFO] [thebluemoo:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-21 16:20:22,738 [INFO] [thebluemoo] Extracted 16 specials using model 'gemini-3.1-flash-lite'
+2026-12-21 16:20:22,740 [INFO] Scraper run finished. Wrote 1 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json
+2026-12-22 11:38:27,560 [INFO] Starting scraper run for 19 restaurants
+2026-12-22 11:38:27,562 [INFO] Processing 'Old Buffalo's Outpost Bar & Grill' (slug=oldbuffalo, source_type=static_html)
+2026-12-22 11:38:27,877 [INFO] [oldbuffalo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:38:27,884 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:38:29,024 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-22 11:38:29,025 [WARNING] [oldbuffalo:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-22 11:38:30,025 [INFO] [oldbuffalo:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-22 11:38:30,026 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:39:11,044 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:39:11,052 [INFO] [oldbuffalo:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-22 11:39:11,052 [INFO] [oldbuffalo] Extracted 21 specials using model 'gemini-3.1-flash-lite'
+2026-12-22 11:39:11,052 [INFO] Processing 'Wings Etc. Grill & Pub' (slug=wingsetc.g, source_type=static_html)
+2026-12-22 11:39:11,341 [INFO] [wingsetc.g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:39:11,342 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:39:12,446 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:39:12,447 [INFO] [wingsetc.g:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:39:12,447 [INFO] [wingsetc.g] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:39:12,448 [INFO] Processing 'Walt's Pub & Grill' (slug=waltspub&g, source_type=static_html)
+2026-12-22 11:39:12,716 [INFO] [waltspub&g:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:39:12,717 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:39:13,255 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-22 11:39:13,256 [WARNING] [waltspub&g:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-22 11:39:14,257 [INFO] [waltspub&g:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-22 11:39:14,257 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:39:16,571 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:39:16,573 [INFO] [waltspub&g:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-22 11:39:16,573 [INFO] [waltspub&g] Extracted 4 specials using model 'gemini-3.1-flash-lite'
+2026-12-22 11:39:16,573 [INFO] Processing 'Boomerangs' (slug=boomerangs, source_type=static_html)
+2026-12-22 11:39:16,833 [INFO] [boomerangs:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:39:16,833 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:39:17,748 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-22 11:39:17,751 [WARNING] [boomerangs:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-22 11:39:18,751 [INFO] [boomerangs:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-22 11:39:18,752 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:39:25,030 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:39:25,032 [INFO] [boomerangs:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-22 11:39:25,032 [INFO] [boomerangs] Extracted 15 specials using model 'gemini-3.1-flash-lite'
+2026-12-22 11:39:25,032 [INFO] Processing 'Digby's Pub and Patio' (slug=digbyspuba, source_type=static_html)
+2026-12-22 11:39:25,243 [INFO] Redirecting https://www.digbyspub.com/lafayette-digby-s-pub-and-patio-happy-hours-specials -> https://digbyspub.com/lafayette-digby-s-pub-and-patio-happy-hours-specials
+2026-12-22 11:39:25,438 [INFO] [digbyspuba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:39:25,438 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:39:26,784 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:39:26,786 [INFO] [digbyspuba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:39:26,786 [INFO] [digbyspuba] Extracted 5 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:39:26,786 [INFO] Processing 'Burt's Place' (slug=burtsplace, source_type=static_html)
+2026-12-22 11:39:27,041 [INFO] [burtsplace:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:39:27,042 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:39:28,537 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:39:28,539 [INFO] [burtsplace:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:39:28,539 [INFO] [burtsplace] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:39:28,539 [INFO] Processing 'The Tap' (slug=thetap, source_type=image)
+2026-12-22 11:39:29,112 [INFO] [thetap:image] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:39:29,113 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:39:31,290 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-22 11:39:31,291 [WARNING] [thetap:image] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-22 11:39:32,292 [INFO] [thetap:image] Trying model 'gemini-3.5-flash' (attempt 2/5)
+2026-12-22 11:39:32,293 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:41:38,431 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:41:38,434 [INFO] [thetap:image] Succeeded using model 'gemini-3.5-flash'
+2026-12-22 11:41:38,435 [INFO] [thetap] Extracted 7 specials using model 'gemini-3.5-flash'
+2026-12-22 11:41:38,435 [INFO] Processing 'Knickerbocker Saloon' (slug=knickerboc, source_type=static_html)
+2026-12-22 11:41:39,208 [INFO] [knickerboc:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:41:39,209 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:41:40,187 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-22 11:41:40,189 [WARNING] [knickerboc:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-22 11:41:41,190 [INFO] [knickerboc:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-22 11:41:41,191 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:41:43,500 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:41:43,503 [INFO] [knickerboc:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-22 11:41:43,503 [INFO] [knickerboc] Extracted 6 specials using model 'gemini-3.1-flash-lite'
+2026-12-22 11:41:43,503 [INFO] Processing 'Brothers Bar and Grill' (slug=brothersba, source_type=static_html)
+2026-12-22 11:41:45,082 [INFO] [brothersba:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:41:45,083 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:41:46,368 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:41:46,370 [INFO] [brothersba:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:41:46,370 [INFO] [brothersba] Extracted 6 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:41:46,370 [INFO] Processing 'Country Cafe' (slug=countrycaf, source_type=static_html)
+2026-12-22 11:41:47,697 [INFO] [countrycaf:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:41:47,698 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:41:48,496 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:41:48,498 [INFO] [countrycaf:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:41:48,498 [INFO] [countrycaf] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:41:48,498 [INFO] Processing 'El Molino Mexican Restaurant' (slug=elmolinome, source_type=static_html)
+2026-12-22 11:41:48,788 [INFO] [elmolinome:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:41:48,789 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:41:51,671 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:41:51,672 [INFO] [elmolinome:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:41:51,673 [INFO] [elmolinome] Extracted 21 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:41:51,673 [INFO] Processing 'La Fiesta Burrito' (slug=lafiestabu, source_type=pdf)
+2026-12-22 11:41:53,668 [INFO] [lafiestabu:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:41:53,668 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:41:54,634 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:41:54,636 [INFO] [lafiestabu:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:41:54,636 [INFO] [lafiestabu] Extracted 2 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:41:54,636 [INFO] Processing 'People's Brewing Co.' (slug=peoplesbre, source_type=dynamic_js)
+2026-12-22 11:42:04,733 [INFO] [peoplesbre:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:42:04,733 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:05,628 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:42:05,630 [INFO] [peoplesbre:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:42:05,630 [INFO] [peoplesbre] Extracted 0 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:42:05,631 [INFO] Processing 'Mitchell's Mex' (slug=mitchellsm, source_type=static_html)
+2026-12-22 11:42:05,892 [INFO] [mitchellsm:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:42:05,893 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:06,429 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-22 11:42:06,431 [WARNING] [mitchellsm:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-22 11:42:07,432 [INFO] [mitchellsm:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-22 11:42:07,433 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:07,993 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:42:07,995 [INFO] [mitchellsm:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-22 11:42:07,995 [INFO] [mitchellsm] Extracted 0 specials using model 'gemini-3.1-flash-lite'
+2026-12-22 11:42:07,995 [INFO] Processing 'Chili's Bar and Grill' (slug=chilisbara, source_type=static_html)
+2026-12-22 11:42:08,389 [INFO] [chilisbara:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:42:08,390 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:09,286 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:42:09,287 [INFO] [chilisbara:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:42:09,287 [INFO] [chilisbara] Extracted 1 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:42:09,288 [INFO] Processing 'Noble Roman's Craft Pizza & Pub' (slug=nobleroman, source_type=static_html)
+2026-12-22 11:42:09,976 [INFO] [nobleroman:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:42:09,976 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:12,107 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:42:12,109 [INFO] [nobleroman:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:42:12,109 [INFO] [nobleroman] Extracted 15 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:42:12,110 [INFO] Processing 'Hunters Pub' (slug=hunterspub, source_type=static_html)
+2026-12-22 11:42:12,425 [INFO] [hunterspub:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:42:12,426 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:13,173 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-22 11:42:13,175 [WARNING] [hunterspub:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-22 11:42:14,176 [INFO] [hunterspub:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-22 11:42:14,177 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:15,603 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:42:15,604 [INFO] [hunterspub:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-22 11:42:15,604 [INFO] [hunterspub] Extracted 8 specials using model 'gemini-3.1-flash-lite'
+2026-12-22 11:42:15,605 [INFO] Processing 'Brick and Mortar Pub' (slug=brickandmo, source_type=menu_tab_js)
+2026-12-22 11:42:23,204 [INFO] [brickandmo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:42:23,205 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:24,404 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:42:24,406 [INFO] [brickandmo:text] Succeeded using model 'gemini-3.5-flash-lite'
+2026-12-22 11:42:24,406 [INFO] [brickandmo] Extracted 4 specials using model 'gemini-3.5-flash-lite'
+2026-12-22 11:42:24,406 [INFO] Processing 'The Blue Moose' (slug=thebluemoo, source_type=square_specials_js)
+2026-12-22 11:42:29,198 [INFO] Found 6 Square specials links on https://www.thebluemoose.co/specials
+2026-12-22 11:42:46,597 [INFO] [thebluemoo:text] Trying model 'gemini-3.5-flash-lite' (attempt 1/5)
+2026-12-22 11:42:46,598 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:47,179 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-22 11:42:47,180 [WARNING] [thebluemoo:text] Model 'gemini-3.5-flash-lite' hit transient/overload error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-12-22 11:42:48,181 [INFO] [thebluemoo:text] Trying model 'gemini-3.1-flash-lite' (attempt 2/5)
+2026-12-22 11:42:48,182 [INFO] AFC is enabled with max remote calls: 10.
+2026-12-22 11:42:50,907 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-22 11:42:50,908 [INFO] [thebluemoo:text] Succeeded using model 'gemini-3.1-flash-lite'
+2026-12-22 11:42:50,909 [INFO] [thebluemoo] Extracted 15 specials using model 'gemini-3.1-flash-lite'
+2026-12-22 11:42:50,911 [INFO] Scraper run finished. Wrote 19 restaurants to C:\Boiler Specials\Version 1.0\scraper\all_restaurants_data.json

@@ -149,5 +149,23 @@
     "logo": "logos/hunters_pub.png",
     "address": "1092 Sagamore Parkway, West Lafayette, IN 47906",
     "phone": "765-463-7785"
+  },
+    {
+	  "id": 18,
+	  "name": "Brick and Mortar Pub",
+	  "url": "https://www.brickandmortarpubin.com",
+	  "source_type": "menu_tab_js",
+	  "logo": "logos/brickandmortarpub.jpg",
+	  "address": "114 E. Main St., Delphi, IN 46923",
+	  "phone": "765-201-7625"
+  },
+    {
+	  "id": 19,
+	  "name": "The Blue Moose",
+	  "url": "https://www.thebluemoose.co/specials",
+	  "source_type": "square_specials_js",
+	  "logo": "logos/blue_moose_logo.webp",
+	  "address": "102 W. Main St., Delphi, IN 46923",
+	  "phone": "765-201-7011"
   }
 ]

@@ -12,48 +12,48 @@
         "days": [
           "Monday"
         ],
-        "title": "Monday Lunch Special",
-        "Description": "Roasted Pork Loin with Scalloped Potatoes and Veggies or Grilled Cheese and Tomato Soup for $10.25"
+        "title": "Lunch: Roasted Pork Loin or Grilled Cheese",
+        "Description": "Roasted Pork Loin with Scalloped Potatoes and Veggies or Grilled Cheese and Tomato Soup for $10.25."
       },
       {
         "id": "oldbuffalo-2",
         "days": [
           "Tuesday"
         ],
-        "title": "Tuesday Lunch Special",
-        "Description": "Turkey Manhattan with Mashed Potatoes and Veggies for $10.25"
+        "title": "Lunch: Turkey Manhattan",
+        "Description": "Turkey Manhattan with Mashed Potatoes and Veggies for $10.25."
       },
       {
         "id": "oldbuffalo-3",
         "days": [
           "Wednesday"
         ],
-        "title": "Wednesday Lunch Special",
-        "Description": "Lasagna with Side Salad and Garlic Toast for $10.25"
+        "title": "Lunch: Lasagna",
+        "Description": "Lasagna with side salad and garlic toast for $10.25."
       },
       {
         "id": "oldbuffalo-4",
         "days": [
           "Thursday"
         ],
-        "title": "Thursday Lunch Special",
-        "Description": "BBQ Ribs with Mac+Chz and Slaw for $10.25"
+        "title": "Lunch: BBQ Ribs",
+        "Description": "BBQ Ribs with Mac+Chz and Slaw for $10.25."
       },
       {
         "id": "oldbuffalo-5",
         "days": [
           "Friday"
         ],
-        "title": "Friday Lunch Special",
-        "Description": "Prime Rib with Red Potatoes and Veggies for $11.25"
+        "title": "Lunch: Prime Rib",
+        "Description": "Prime Rib with Red Potatoes and Veggies for $11.25."
       },
       {
         "id": "oldbuffalo-6",
         "days": [
           "Saturday"
         ],
-        "title": "Saturday Lunch Special",
-        "Description": "BBQ Sandwich Basket for $10.95"
+        "title": "Lunch: BBQ Sandwich Basket",
+        "Description": "BBQ Sandwich Basket for $10.95."
       },
       {
         "id": "oldbuffalo-7",
@@ -61,23 +61,23 @@
           "Monthly"
         ],
         "title": "Sandwich of the Month",
-        "Description": "Hawaiian Chicken for $10.95"
+        "Description": "Hawaiian Chicken sandwich for $10.95."
       },
       {
         "id": "oldbuffalo-8",
         "days": [
           "Monday"
         ],
-        "title": "Monday Dinner Special",
-        "Description": "95\u00a2 Traditional or Char-Buffed Wings (dine-in only)"
+        "title": "Dinner: Wings",
+        "Description": "95\u00a2 Traditional or Char-Buffed Wings (dine-in only)."
       },
       {
         "id": "oldbuffalo-9",
         "days": [
           "Tuesday"
         ],
-        "title": "Tuesday Dinner Special",
-        "Description": "Tenderloin Baskets - Breaded/Grilled for $9.95"
+        "title": "Dinner: Tenderloin Baskets",
+        "Description": "Breaded or Grilled Tenderloin Baskets for $9.95."
       },
       {
         "id": "oldbuffalo-10",
@@ -85,55 +85,56 @@
           "Tuesday"
         ],
         "title": "Tequila 2'sDay",
-        "Description": "$2 Beef Tacos (5pm to 9pm, dine-in only)"
+        "Description": "$2 Beef Tacos (dine-in only) from 5pm to 9pm."
       },
       {
         "id": "oldbuffalo-11",
         "days": [
           "Wednesday"
         ],
-        "title": "Wednesday Dinner Special",
-        "Description": "Big Angus Basket for $9.95"
+        "title": "Dinner: Big Angus Basket",
+        "Description": "Big Angus Basket for $9.95."
       },
       {
         "id": "oldbuffalo-12",
         "days": [
           "Thursday"
         ],
-        "title": "Thursday Dinner Special",
-        "Description": "BBQ Ribs 1/2 Rack for $12.95, Full Rack for $15.95"
+        "title": "Dinner: BBQ Ribs",
+        "Description": "BBQ Ribs, 1/2 Rack for $12.95 or Full Rack for $15.95."
       },
       {
         "id": "oldbuffalo-13",
         "days": [
           "Friday"
         ],
-        "title": "Friday Dinner Special",
-        "Description": "Prime Rib for $23.95, Grilled Chicken Breast for $15.95, Hand-Breaded Catfish Fillet for $15.95"
+        "title": "Dinner: Prime Rib, Chicken, or Catfish",
+        "Description": "Prime Rib for $23.95, Grilled Chicken Breast for $15.95, or Hand-Breaded Catfish Fillet for $15.95."
       },
       {
         "id": "oldbuffalo-14",
         "days": [
           "Saturday"
         ],
-        "title": "Saturday Dinner Special",
-        "Description": "14oz NY Strip for $23.95, Grilled Chicken Breast for $15.95, Hand-Breaded Catfish Fillet for $15.95"
+        "title": "Dinner: NY Strip, Chicken, or Catfish",
+        "Description": "14oz NY Strip for $23.95, Grilled Chicken Breast for $15.95, or Hand-Breaded Catfish Fillet for $15.95."
       },
       {
         "id": "oldbuffalo-15",
         "days": [
-          "Monday"
+          "Monday",
+          "Wednesday"
         ],
-        "title": "Monday Drink Special",
-        "Description": "$2.75 Domestic or $4.75 Craft Pints"
+        "title": "Drink: Pints",
+        "Description": "$2.75 Domestic or $4.75 Craft Pints."
       },
       {
         "id": "oldbuffalo-16",
         "days": [
           "Tuesday"
         ],
-        "title": "Tuesday Drink Special",
-        "Description": "$3.25 Premium Well Drinks"
+        "title": "Drink: Premium Well Drinks",
+        "Description": "$3.25 Premium Well Drinks."
       },
       {
         "id": "oldbuffalo-17",
@@ -141,47 +142,39 @@
           "Tuesday"
         ],
         "title": "Tequila 2'sDay Drinks",
-        "Description": "$2 Old Buffalo's Patron Barrel Select Reposado Shots, $2 Margaritas (5pm to 9pm)"
+        "Description": "$2 Old Buffalo's Patron Barrel Select Reposado Shots and $2 Margaritas from 5pm to 9pm."
       },
       {
         "id": "oldbuffalo-18",
         "days": [
-          "Wednesday"
+          "Thursday"
         ],
-        "title": "Wednesday Drink Special",
-        "Description": "$2.75 Domestic or $4.75 Craft Pints"
+        "title": "Drink: Domestic Buckets",
+        "Description": "$16 Domestic Buckets."
       },
       {
         "id": "oldbuffalo-19",
         "days": [
-          "Thursday"
+          "Friday"
         ],
-        "title": "Thursday Drink Special",
-        "Description": "$16 Domestic Buckets"
+        "title": "Drink: Wine",
+        "Description": "$3.95 Wines by the Glass."
       },
       {
         "id": "oldbuffalo-20",
         "days": [
-          "Friday"
+          "Saturday"
         ],
-        "title": "Friday Drink Special",
-        "Description": "$3.95 Wines by the Glass"
+        "title": "Drink: Drafts and Long Islands",
+        "Description": "$4.75 Domestic or $6 Craft 24oz Drafts, and $5.50 Long Islands."
       },
       {
         "id": "oldbuffalo-21",
         "days": [
           "Saturday"
         ],
-        "title": "Saturday Drink Special",
-        "Description": "$4.75 Domestic or $6 Craft 24oz Drafts, $5.50 Long Islands"
-      },
-      {
-        "id": "oldbuffalo-22",
-        "days": [
-          "Saturday"
-        ],
         "title": "Saturday Happy Hour",
-        "Description": "$3 Screwdrivers, Greyhounds, Mimosas and Bloody Marys (11am to 2pm)"
+        "Description": "$3 Screwdrivers, Greyhounds, Mimosas and Bloody Marys from 11am to 2pm."
       }
     ]
   },
@@ -198,32 +191,32 @@
         "days": [
           "Monday"
         ],
-        "title": "Monday Wings and Domestic Bottles",
-        "Description": "Traditional Wings, Boneless Wings, and Domestic Bottles specials."
+        "title": "Monday Wings & Domestic Bottles",
+        "Description": "Traditional Wings, Boneless Wings, and Domestic Bottles."
       },
       {
         "id": "wingsetc.g-2",
         "days": [
           "Tuesday"
         ],
-        "title": "Tuesday Diner Burger and Domestic Pints",
-        "Description": "Diner Burger and Domestic Pints specials."
+        "title": "Tuesday Diner Burger & Domestic Pints",
+        "Description": "Diner Burger and Domestic Pints."
       },
       {
         "id": "wingsetc.g-3",
         "days": [
           "Wednesday"
         ],
-        "title": "Wednesday Buffalo Shrimp and Domestic Schooners",
-        "Description": "Buffalo Shrimp and Domestic Schooners specials."
+        "title": "Wednesday Buffalo Shrimp & Domestic Schooners",
+        "Description": "Buffalo Shrimp and Domestic Schooners."
       },
       {
         "id": "wingsetc.g-4",
         "days": [
           "Thursday"
         ],
-        "title": "Thursday Boneless Wings and Domestic Pitchers",
-        "Description": "Boneless Wings and 60 oz. Domestic Pitchers specials."
+        "title": "Thursday Boneless Wings & Domestic Pitchers",
+        "Description": "Boneless Wings and 60 oz. Domestic Pitchers."
       },
       {
         "id": "wingsetc.g-5",
@@ -235,7 +228,7 @@
           "Friday"
         ],
         "title": "Lunch Specials",
-        "Description": "Available Monday through Friday from 11 am to 2 pm featuring Chicken Tenders, Buffalo Chicken Wrap, Crispy Chicken Bacon Wrap, Grilled Chicken Wrap, All-American Diner Burger, \u201cHawgzilla\u201d Pulled Pork Sandwich, Traditional Wings, and Boneless Wings."
+        "Description": "Available Monday through Friday from 11 am to 2 pm: Chicken Tenders, Buffalo Chicken Wrap, Crispy Chicken Bacon Wrap, Grilled Chicken Wrap, All-American Diner Burger, \u201cHawgzilla\u201d Pulled Pork Sandwich, Traditional Wings, and Boneless Wings."
       }
     ]
   },
@@ -250,42 +243,35 @@
       {
         "id": "waltspub&g-1",
         "days": [
-          "Friday"
+          "Friday",
+          "Saturday"
         ],
         "title": "Dinner Specials",
-        "Description": "Dinner Specials Starting at 5pm from 5 pm - 11 pm"
+        "Description": "Dinner specials starting at 5pm, served from 5 pm to 11 pm."
       },
       {
         "id": "waltspub&g-2",
         "days": [
-          "Saturday"
+          "Sunday"
         ],
-        "title": "Dinner Specials",
-        "Description": "Dinner Specials Starting at 5pm from 5 pm - 11 pm"
+        "title": "Brunch",
+        "Description": "Serving brunch every Sunday from 10 am to 2 pm."
       },
       {
         "id": "waltspub&g-3",
         "days": [
-          "Sunday"
+          "Tuesday"
         ],
-        "title": "Sunday Brunch",
-        "Description": "Serving brunch every Sunday from 10 am - 2 pm"
+        "title": "Kids Eat Free",
+        "Description": "Kids eat free with the purchase of an adult entree from 11 am to 10 pm."
       },
       {
         "id": "waltspub&g-4",
         "days": [
-          "Tuesday"
-        ],
-        "title": "Kids Eat Free",
-        "Description": "Kids eat FREE on Tuesdays with purchase of adult entree from 11 am - 10 pm"
-      },
-      {
-        "id": "waltspub&g-5",
-        "days": [
           "Wednesday"
         ],
-        "title": "Wing Special",
-        "Description": "In-house special Buy one regular order of wings, get one on us! Join us every Wednesday for wing specials from 11 am - 10 pm"
+        "title": "Wing Specials",
+        "Description": "Buy one regular order of wings, get one on us from 11 am to 10 pm."
       }
     ]
   },
@@ -302,40 +288,120 @@
         "days": [
           "Tuesday"
         ],
-        "title": "Tuesday Specials",
-        "Description": "$10 Handhelds, $8 Craft Pitchers, and $6 Margarita Pitchers."
+        "title": "$10 Handhelds",
+        "Description": "Handheld items available for $10."
       },
       {
         "id": "boomerangs-2",
         "days": [
-          "Wednesday"
+          "Tuesday"
         ],
-        "title": "Wednesday Specials",
-        "Description": "$10 Boneless Wings and $3 Yuengling Pints."
+        "title": "$8 Craft Pitchers",
+        "Description": "Craft beer pitchers available for $8."
       },
       {
         "id": "boomerangs-3",
         "days": [
-          "Thursday"
+          "Tuesday"
         ],
-        "title": "Thursday Specials",
-        "Description": "$10 Pan Crusted Chicken and $3 Long Island Pitchers."
+        "title": "$6 Margarita Pitchers",
+        "Description": "Margarita pitchers available for $6."
       },
       {
         "id": "boomerangs-4",
         "days": [
-          "Friday"
+          "Wednesday"
         ],
-        "title": "Friday Specials",
-        "Description": "$10 Hot Honey Pizza, $5 Domestic Pitchers, and $4 Double Wells."
+        "title": "$10 Boneless Wings",
+        "Description": "Boneless wings available for $10."
       },
       {
         "id": "boomerangs-5",
         "days": [
+          "Wednesday"
+        ],
+        "title": "$3 Yuengling Pints",
+        "Description": "Yuengling pints available for $3."
+      },
+      {
+        "id": "boomerangs-6",
+        "days": [
+          "Thursday"
+        ],
+        "title": "$10 Pan Crusted Chicken",
+        "Description": "Pan crusted chicken available for $10."
+      },
+      {
+        "id": "boomerangs-7",
+        "days": [
+          "Thursday"
+        ],
+        "title": "$3 Long Island Pitchers",
+        "Description": "Long Island iced tea pitchers available for $3."
+      },
+      {
+        "id": "boomerangs-8",
+        "days": [
+          "Friday"
+        ],
+        "title": "$10 Hot Honey Pizza",
+        "Description": "Hot honey pizza available for $10."
+      },
+      {
+        "id": "boomerangs-9",
+        "days": [
+          "Friday"
+        ],
+        "title": "$5 Domestic Pitchers",
+        "Description": "Domestic beer pitchers available for $5."
+      },
+      {
+        "id": "boomerangs-10",
+        "days": [
+          "Friday"
+        ],
+        "title": "$4 Double Wells",
+        "Description": "Double well drinks available for $4."
+      },
+      {
+        "id": "boomerangs-11",
+        "days": [
           "Saturday"
         ],
-        "title": "Saturday Specials",
-        "Description": "$10 Boneless Wings, $5 24oz Stadium Cups (Bud Light & Mich Ultra), $4 Seltzers (High Noon, White Claw, Sun Cruiser), $3 Long Island Pitchers, and $2 Busch Lights."
+        "title": "$10 Boneless Wings",
+        "Description": "Boneless wings available for $10."
+      },
+      {
+        "id": "boomerangs-12",
+        "days": [
+          "Saturday"
+        ],
+        "title": "$5 24oz Stadium Cups",
+        "Description": "24oz Stadium Cups of Bud Light and Mich Ultra for $5."
+      },
+      {
+        "id": "boomerangs-13",
+        "days": [
+          "Saturday"
+        ],
+        "title": "$4 Seltzers",
+        "Description": "High Noon, White Claw, and Sun Cruiser seltzers for $4."
+      },
+      {
+        "id": "boomerangs-14",
+        "days": [
+          "Saturday"
+        ],
+        "title": "$3 Long Island Pitchers",
+        "Description": "Long Island iced tea pitchers available for $3."
+      },
+      {
+        "id": "boomerangs-15",
+        "days": [
+          "Saturday"
+        ],
+        "title": "$2 Busch Lights",
+        "Description": "Busch Light beers available for $2."
       }
     ]
   },
@@ -350,22 +416,22 @@
       {
         "id": "digbyspuba-1",
         "days": [
-          "Thursday"
-        ],
-        "title": "Thursday Drink and Food Specials",
-        "Description": "Doubles for the price of singles, $7 Beer & a Shot, and $9.99 Chicken Sliders."
-      },
-      {
-        "id": "digbyspuba-2",
-        "days": [
           "Monday",
           "Tuesday",
           "Wednesday",
           "Thursday",
           "Friday"
         ],
-        "title": "Happy Hour",
-        "Description": "Half-priced apps, $3 Digby's Lemonade, $3 Domestic Beer, and $5 Beer & a Shot. Available Monday-Friday 2:00 PM - 5:00 PM."
+        "title": "Happy Hour Specials",
+        "Description": "HALF-PRICED APPS! $3 Digby's Lemonade, $3 Domestic Beer, and $5 Beer & a Shot available Monday-Friday from 2:00 PM to 5:00 PM."
+      },
+      {
+        "id": "digbyspuba-2",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Specials",
+        "Description": "Doubles for the price of singles!, $7 Beer & a Shot, and $9.99 Chicken Sliders."
       },
       {
         "id": "digbyspuba-3",
@@ -380,7 +446,7 @@
         "days": [
           "Saturday"
         ],
-        "title": "Saturday Drink Specials",
+        "title": "Saturday Specials",
         "Description": "$4 Grape or Cherry Bomb, $6 Smarties, and $6 Vodka Redbull."
       },
       {
@@ -388,7 +454,7 @@
         "days": [
           "Sunday"
         ],
-        "title": "Sunday Brunch & Drink Specials",
+        "title": "Sunday Specials",
         "Description": "$4 Bloody Mary's, $4 Screwdrivers, $4 Mimosas, and $15 Domestic Buckets."
       }
     ]
@@ -404,58 +470,51 @@
       {
         "id": "burtsplace-1",
         "days": [
+          "Tuesday"
+        ],
+        "title": "Appetizer Trios and Tall Domestic Beers",
+        "Description": "$10 Appetizer Trios and $2.22 Tall Domestic Beers (16 OZ) from 04:00 PM - 10:00 PM"
+      },
+      {
+        "id": "burtsplace-2",
+        "days": [
           "Wednesday"
         ],
         "title": "1/2 Price Bottles of Wine",
         "Description": "1/2 Price Bottles of Wine from 04:00 PM - 10:00 PM"
       },
       {
-        "id": "burtsplace-2",
+        "id": "burtsplace-3",
         "days": [
           "Thursday"
         ],
         "title": "$25 Pitchers and Pies",
-        "Description": "Pitcher of draft beer and 12\" two topping deep or thin crust pizza from 04:00 PM - 10:00 PM"
-      },
-      {
-        "id": "burtsplace-3",
-        "days": [
-          "Friday"
-        ],
-        "title": "$2 off Fanta Friday craft cocktails",
-        "Description": "$2 off Fanta Friday craft cocktails from 04:00 PM - 06:00 PM"
+        "Description": "Pitcher of draft beer and 12\" two topping deep or thin crust pizza for $25 from 04:00 PM - 10:00 PM"
       },
       {
         "id": "burtsplace-4",
         "days": [
-          "Saturday"
+          "Friday"
         ],
-        "title": "Weekend Pizza and Breadsticks Special",
-        "Description": "Breadsticks $3, 12\" 1 topping deep dish pizza - $16, 12\" 1 topping thin crust pizza - $10 from 12:00 PM - 04:00 PM"
+        "title": "Fanta Friday Craft Cocktails",
+        "Description": "$2 off Fanta Friday craft cocktails from 04:00 PM - 06:00 PM"
       },
       {
         "id": "burtsplace-5",
         "days": [
+          "Saturday",
           "Sunday"
         ],
         "title": "Weekend Pizza and Breadsticks Special",
-        "Description": "Breadsticks $3, 12\" 1 topping deep dish pizza - $16, 12\" 1 topping thin crust pizza - $10 from 12:00 PM - 04:00 PM"
+        "Description": "Breadsticks for $3, 12\" 1 topping deep dish pizza for $16, and 12\" 1 topping thin crust pizza for $10 from 12:00 PM - 04:00 PM"
       },
       {
         "id": "burtsplace-6",
         "days": [
           "Monday"
         ],
-        "title": "10\" 2 topping thin crust pizza - $10",
-        "Description": "10\" 2 topping thin crust pizza - $10 from 04:00 PM - 10:00 PM"
-      },
-      {
-        "id": "burtsplace-7",
-        "days": [
-          "Tuesday"
-        ],
-        "title": "$10 Appetizer Trios & Tall Domestic Beers",
-        "Description": "$10 Appetizer Trios and $2.22 Tall Domestic Beers (16 OZ) from 04:00 PM - 10:00 PM"
+        "title": "10\" Thin Crust Pizza Special",
+        "Description": "10\" 2 topping thin crust pizza for $10 from 04:00 PM - 10:00 PM"
       }
     ]
   },
@@ -481,7 +540,7 @@
           "Tuesday"
         ],
         "title": "$2 Wells & $4 Double Wells",
-        "Description": "$2 wells and $4 double wells"
+        "Description": "$2 Wells and $4 Double Wells"
       },
       {
         "id": "thetap-3",
@@ -489,7 +548,7 @@
           "Wednesday"
         ],
         "title": "$1 Traditional Wings",
-        "Description": "$1 traditional wings"
+        "Description": "$1 Traditional Wings"
       },
       {
         "id": "thetap-4",
@@ -497,7 +556,7 @@
           "Thursday"
         ],
         "title": "$8 Core Tap Beer Growler Fills & $5 Mojitos",
-        "Description": "$8 core tap beer growler fills and $5 mojitos"
+        "Description": "$8 Core Tap Beer Growler Fills and $5 Mojitos"
       },
       {
         "id": "thetap-5",
@@ -505,7 +564,7 @@
           "Friday"
         ],
         "title": "$20 Canned Cocktail Buckets (5)",
-        "Description": "$20 canned cocktail buckets (5)"
+        "Description": "$20 Canned Cocktail Buckets (5)"
       },
       {
         "id": "thetap-6",
@@ -513,7 +572,7 @@
           "Saturday"
         ],
         "title": "$5 Jameson, Captain Morgan, and Tito's Shots",
-        "Description": "$5 Jameson, Captain Morgan, and Tito's shots"
+        "Description": "$5 Jameson, Captain Morgan, and Tito's Shots"
       },
       {
         "id": "thetap-7",
@@ -521,7 +580,7 @@
           "Sunday"
         ],
         "title": "$8 Core Tap Beer Growler Fills",
-        "Description": "$8 core tap beer growler fills"
+        "Description": "$8 Core Tap Beer Growler Fills"
       }
     ]
   },
@@ -538,7 +597,7 @@
         "days": [
           "Sunday"
         ],
-        "title": "Sunday Well Drinks",
+        "title": "Well Drinks",
         "Description": "$4 Well Drinks"
       },
       {
@@ -547,7 +606,7 @@
           "Monday"
         ],
         "title": "Karaoke Night",
-        "Description": "$6 Shot & Beer Karaoke Night!"
+        "Description": "$6 Shot & Beer Karaoke Night"
       },
       {
         "id": "knickerboc-3",
@@ -562,8 +621,8 @@
         "days": [
           "Wednesday"
         ],
-        "title": "Martini Night & Live Jazz",
-        "Description": "Martini Night! Live Jazz!"
+        "title": "Martini Night",
+        "Description": "Martini Night with Live Jazz"
       },
       {
         "id": "knickerboc-5",
@@ -571,7 +630,7 @@
           "Thursday"
         ],
         "title": "Double Cocktails",
-        "Description": "Double Cocktails for Single price"
+        "Description": "Double Cocktails for the price of a single"
       },
       {
         "id": "knickerboc-6",
@@ -580,7 +639,7 @@
           "Saturday"
         ],
         "title": "Live Music & Features",
-        "Description": "LIVE MUSIC New weekly Features & Sampling Events (check availability)"
+        "Description": "Live Music, new weekly features, and sampling events"
       }
     ]
   },
@@ -598,7 +657,7 @@
           "Monday"
         ],
         "title": "Monday Drink Specials",
-        "Description": "$3 Double Well Mixers, $3 Domestic Drafts, and $6 ALL 32oz. LIT Pitchers."
+        "Description": "$3 Double Well Mixers, $3 Domestic Drafts, $6 ALL 32oz. LIT Pitchers"
       },
       {
         "id": "brothersba-2",
@@ -606,15 +665,15 @@
           "Tuesday"
         ],
         "title": "Tuesday Mug Club Specials",
-        "Description": "$3 MUG CLUB! $2.50 Busch Light [Refill], $3 Domestic Draft [Refill], $3 Double Well Mixer [Refill], $3.50 OG Long Island [Refill], $3.50 Craft/Import [Refill], and $3 Lemon Drop Shots."
+        "Description": "$3 MUG CLUB!, $2.50 Busch Light [Refill], $3 Domestic Draft [Refill], $3 Double Well Mixer [Refill], $3.50 OG Long Island [Refill], $3.50 Craft/Import [Refill], $3 Lemon Drop Shots"
       },
       {
         "id": "brothersba-3",
         "days": [
           "Wednesday"
         ],
-        "title": "Wednesday Food and Drink Specials",
-        "Description": "25\u00a2 WINGS 9pm-Gone (Dine-In Only*), $2 Busch Light Cans, $3 Double Well Mixers, $4 Jager Bombs, and $6 ALL 32oz. LIT Pitchers."
+        "title": "Wednesday Wings and Drinks",
+        "Description": "25\u00a2 WINGS 9pm-Gone (Dine-In Only*), $2 Busch Light Cans, $3 Double Well Mixers, $4 Jager Bombs, $6 ALL 32oz. LIT Pitchers"
       },
       {
         "id": "brothersba-4",
@@ -622,7 +681,7 @@
           "Thursday"
         ],
         "title": "Thursday Drink Specials",
-        "Description": "$1 Cherry Bombs, $2 Double Well Mixers, and $6 ALL 32oz. LIT Pitchers."
+        "Description": "$1 Cherry Bombs, $2 Double Well Mixers, $6 ALL 32oz. LIT Pitchers"
       },
       {
         "id": "brothersba-5",
@@ -630,7 +689,7 @@
           "Friday"
         ],
         "title": "Friday Drink Specials",
-        "Description": "$4.50 Corona Bottles, $5 Double Well Mixers, and $7 32oz. OG LIT Pitchers."
+        "Description": "$4.50 Corona Bottles, $5 Double Well Mixers, $7 32oz. OG LIT Pitchers"
       },
       {
         "id": "brothersba-6",
@@ -638,7 +697,7 @@
           "Saturday"
         ],
         "title": "Saturday Drink Specials",
-        "Description": "$4 Fireball Shots, $6 Double Vodka Red Bulls, $6 Double Well Mixers, and $8 32oz. Swamp Water Pitchers."
+        "Description": "$4 Fireball Shots, $6 Double Vodka Red Bulls, $6 Double Well Mixers, $8 32oz. Swamp Water Pitchers"
       }
     ]
   },
@@ -662,170 +721,170 @@
       {
         "id": "elmolinome-1",
         "days": [
-          "Wednesday"
+          "Tuesday"
         ],
-        "title": "27oz Pi\u00f1a Margarita",
-        "Description": "27oz Pi\u00f1a Margarita for $11 from 04:00 PM - 06:00 PM"
+        "title": "Taco Discount",
+        "Description": "Steak tacos/Al Pastor tacos/P Grill tacos - 2$ off from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-2",
         "days": [
-          "Wednesday"
+          "Tuesday"
         ],
-        "title": "Lunch Chimichanga",
-        "Description": "Lunch Chimichanga for $11 from 04:00 PM - 06:00 PM"
+        "title": "27oz Flavored Margarita",
+        "Description": "27oz Flavored Margarita 12$ from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-3",
         "days": [
           "Wednesday"
         ],
-        "title": "Quesadilla Fajita",
-        "Description": "Quesadilla Fajita for $15 from 04:00 PM - 06:00 PM"
+        "title": "27oz Pi\u00f1a Margarita",
+        "Description": "27oz Pi\u00f1a Margarita $11 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-4",
         "days": [
           "Wednesday"
         ],
-        "title": "Enchiladas Verdes",
-        "Description": "Enchiladas Verdes for $14 from 04:00 PM - 06:00 PM"
+        "title": "Lunch Chimichanga",
+        "Description": "Lunch Chimichanga $11 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-5",
         "days": [
-          "Thursday"
+          "Wednesday"
         ],
-        "title": "P Supremo",
-        "Description": "P Supremo for $17 from 04:00 PM - 06:00 PM"
+        "title": "Quesadilla Fajita",
+        "Description": "Quesadilla Fajita $15 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-6",
         "days": [
-          "Thursday"
+          "Wednesday"
         ],
-        "title": "27oz Lime Margarita",
-        "Description": "27oz Lime Margarita for $10 from 04:00 PM - 06:00 PM"
+        "title": "Enchiladas Verdes",
+        "Description": "Enchiladas Verdes $14 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-7",
         "days": [
           "Thursday"
         ],
-        "title": "Quesadilla Hawaiana",
-        "Description": "Quesadilla Hawaiana for $16 from 04:00 PM - 06:00 PM"
+        "title": "P Supremo",
+        "Description": "P Supremo $17 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-8",
         "days": [
           "Thursday"
         ],
-        "title": "Lunch Fajitas",
-        "Description": "Lunch Fajitas for $11 from 04:00 PM - 06:00 PM"
+        "title": "27oz Lime Margarita",
+        "Description": "27oz Lime Margarita $10 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-9",
         "days": [
-          "Friday"
+          "Thursday"
         ],
-        "title": "46oz Flavored Margarita",
-        "Description": "46oz Flavored Margarita for $16 from 04:00 PM - 06:00 PM"
+        "title": "Quesadilla Hawaiana",
+        "Description": "Quesadilla Hawaiana $16 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-10",
         "days": [
-          "Friday"
+          "Thursday"
         ],
-        "title": "Q Tex",
-        "Description": "Q Tex for $16 from 04:00 PM - 06:00 PM"
+        "title": "Lunch Fajitas",
+        "Description": "Lunch Fajitas $11 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-11",
         "days": [
           "Friday"
         ],
-        "title": "Burritos Deluxe",
-        "Description": "Burritos Deluxe for $15 from 04:00 PM - 06:00 PM"
+        "title": "46oz Flavored Margarita",
+        "Description": "46oz Flavored Margarita $16 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-12",
         "days": [
           "Friday"
         ],
-        "title": "Lunch Pollo con Arroz",
-        "Description": "Lunch Pollo con Arroz for $11 from 04:00 PM - 06:00 PM"
+        "title": "Q Tex",
+        "Description": "Q Tex $16 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-13",
         "days": [
-          "Saturday"
+          "Friday"
         ],
-        "title": "Pollo Fiesta",
-        "Description": "Pollo Fiesta for $15 from 04:00 PM - 06:00 PM"
+        "title": "Burritos Deluxe",
+        "Description": "Burritos Deluxe $15 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-14",
         "days": [
-          "Saturday"
+          "Friday"
         ],
-        "title": "Nachos Texanos",
-        "Description": "Nachos Texanos for $15 from 04:00 PM - 06:00 PM"
+        "title": "Lunch Pollo con Arroz",
+        "Description": "Lunch Pollo con Arroz  $11 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-15",
         "days": [
           "Saturday"
         ],
-        "title": "Lunch Burrito Loco",
-        "Description": "Lunch Burrito Loco for $11 from 04:00 PM - 06:00 PM"
+        "title": "Pollo Fiesta",
+        "Description": "Pollo Fiesta $15 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-16",
         "days": [
-          "Monday"
+          "Saturday"
         ],
-        "title": "Burrito Roqueta",
-        "Description": "Burrito Roqueta for $11 from 02:00 PM - 08:00 PM"
+        "title": "Nachos Texanos",
+        "Description": "Nachos Texanos $15 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-17",
         "days": [
-          "Monday"
+          "Saturday"
         ],
-        "title": "22oz Lime Margarita",
-        "Description": "22oz Lime Margarita for $8 from 04:00 PM - 06:00 PM"
+        "title": "Lunch Burrito Loco",
+        "Description": "Lunch Burrito Loco $11 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-18",
         "days": [
           "Monday"
         ],
-        "title": "Carnitas Verdes",
-        "Description": "Carnitas Verdes for $15 from 04:00 PM - 06:00 PM"
+        "title": "Burrito Roqueta",
+        "Description": "Burrito Roqueta $11 from 02:00 PM - 08:00 PM"
       },
       {
         "id": "elmolinome-19",
         "days": [
           "Monday"
         ],
-        "title": "Nachos Carbon",
-        "Description": "Nachos Carbon for $16 from 04:00 PM - 06:00 PM"
+        "title": "22oz Lime Margarita",
+        "Description": "22oz Lime Margarita $8 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-20",
         "days": [
-          "Tuesday"
+          "Monday"
         ],
-        "title": "Taco Special",
-        "Description": "Steak tacos, Al Pastor tacos, and P Grill tacos are $2 off from 04:00 PM - 06:00 PM"
+        "title": "Carnitas Verdes",
+        "Description": "Carnitas Verdes $15 from 04:00 PM - 06:00 PM"
       },
       {
         "id": "elmolinome-21",
         "days": [
-          "Tuesday"
+          "Monday"
         ],
-        "title": "27oz Flavored Margarita",
-        "Description": "27oz Flavored Margarita for $12 from 04:00 PM - 06:00 PM"
+        "title": "Nachos Carbon",
+        "Description": "Nachos Carbon $16 from 04:00 PM - 06:00 PM"
       }
     ]
   },
@@ -840,79 +899,22 @@
       {
         "id": "lafiestabu-1",
         "days": [
-          "Tuesday"
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
         ],
-        "title": "Empanada Special",
-        "Description": "Empanada available for 3.99 each on Tuesdays."
+        "title": "Weekday Specials",
+        "Description": "Various weekday specials including empanadas on Tuesday, torta on Wednesday, huarache on Thursday, and burrito on Friday."
       },
       {
         "id": "lafiestabu-2",
         "days": [
-          "Wednesday"
-        ],
-        "title": "Torta Special",
-        "Description": "Torta available for 4.99 on Wednesdays."
-      },
-      {
-        "id": "lafiestabu-3",
-        "days": [
-          "Thursday"
-        ],
-        "title": "Huarache Special",
-        "Description": "Huarache available for 8.99 on Thursdays."
-      },
-      {
-        "id": "lafiestabu-4",
-        "days": [
-          "Friday"
-        ],
-        "title": "Burrito Special",
-        "Description": "Burrito available for 8.99 on Fridays."
-      },
-      {
-        "id": "lafiestabu-5",
-        "days": [
           "Saturday",
           "Sunday"
         ],
-        "title": "Consome de Borrego",
-        "Description": "Lamb broth available for 11.99 on weekends."
-      },
-      {
-        "id": "lafiestabu-6",
-        "days": [
-          "Saturday",
-          "Sunday"
-        ],
-        "title": "Barbacoa de Borrego",
-        "Description": "Lamb barbacoa available for 17.99 on weekends."
-      },
-      {
-        "id": "lafiestabu-7",
-        "days": [
-          "Saturday",
-          "Sunday"
-        ],
-        "title": "Birria de Res",
-        "Description": "Beef birria available for 16.99 on weekends."
-      },
-      {
-        "id": "lafiestabu-8",
-        "days": [
-          "Saturday",
-          "Sunday"
-        ],
-        "title": "Barbacoa de Res",
-        "Description": "Beef barbacoa available for 16.99 on weekends."
-      },
-      {
-        "id": "lafiestabu-9",
-        "days": [
-          "Saturday",
-          "Sunday"
-        ],
-        "title": "Caldo del Dia",
-        "Description": "Soup of the day available for 16.99 on weekends."
+        "title": "Weekend Specials",
+        "Description": "Weekend specials featuring lamb broth, lamb barbacoa, beef barbacoa, beef birria, and soup of the day."
       }
     ]
   },
@@ -951,8 +953,8 @@
           "Thursday",
           "Friday"
         ],
-        "title": "Happy Hour Drinks",
-        "Description": "Enjoy happy hour specials Monday through Friday from 3 PM to 6 PM featuring $3 domestic drafts, $4 select large drafts and imports, $5 wine and premium drafts, $6 Margarita of the Month, and $7 Tequila Classic Marg."
+        "title": "Happy Hour",
+        "Description": "Happy Hour specials from 3PM to 6PM featuring $3 Bud Light, Miller Lite, and Coors Light 16 oz; $4 Bud Light, Modelo, Miller Lite, Coors Light, and Michelob Ultra 22 oz or Modelo 16 oz; $5 Modelo 22 oz, House Red & White Wine, and Michelob Ultra 22 oz; $6 Margarita of the Month; and $7 Tequila Classic Marg."
       }
     ]
   },
@@ -975,17 +977,19 @@
       {
         "id": "nobleroman-2",
         "days": [
-          "Monday"
+          "Monday",
+          "Thursday"
         ],
-        "title": "Monday Beer Special",
+        "title": "Beer Special",
         "Description": "$3.95 Domestic/Import Pints & Bottles | $4.95 Craft Pints"
       },
       {
         "id": "nobleroman-3",
         "days": [
-          "Monday"
+          "Monday",
+          "Thursday"
         ],
-        "title": "Monday Wine Special",
+        "title": "Wine Special",
         "Description": "$6 By the Glass"
       },
       {
@@ -1001,15 +1005,16 @@
         "days": [
           "Tuesday"
         ],
-        "title": "Tuesday Beer Special",
+        "title": "Beer Special",
         "Description": "50% Off Domestic Pitchers (48oz)"
       },
       {
         "id": "nobleroman-6",
         "days": [
-          "Tuesday"
+          "Tuesday",
+          "Wednesday"
         ],
-        "title": "Tuesday Wine Special",
+        "title": "Wine Special",
         "Description": "1/2 Price Full Bottles"
       },
       {
@@ -1025,19 +1030,11 @@
         "days": [
           "Wednesday"
         ],
-        "title": "Wednesday Tall Beer Special",
+        "title": "Tall Beer Special",
         "Description": "$4.95 Domestic/Imports | $6.95 Craft"
       },
       {
         "id": "nobleroman-9",
-        "days": [
-          "Wednesday"
-        ],
-        "title": "Wednesday Wine Special",
-        "Description": "1/2 Price Full Bottles"
-      },
-      {
-        "id": "nobleroman-10",
         "days": [
           "Thursday"
         ],
@@ -1045,23 +1042,7 @@
         "Description": "15% Off all pasta dishes."
       },
       {
-        "id": "nobleroman-11",
-        "days": [
-          "Thursday"
-        ],
-        "title": "Thursday Beer Special",
-        "Description": "$3.95 Domestic/Import Pints & Bottles | $4.95 Craft Pints"
-      },
-      {
-        "id": "nobleroman-12",
-        "days": [
-          "Thursday"
-        ],
-        "title": "Thursday Wine Special",
-        "Description": "$6 By the Glass"
-      },
-      {
-        "id": "nobleroman-13",
+        "id": "nobleroman-10",
         "days": [
           "Friday"
         ],
@@ -1069,15 +1050,16 @@
         "Description": "10% Off selected Signature or House pizza. Ask in-store for details."
       },
       {
-        "id": "nobleroman-14",
+        "id": "nobleroman-11",
         "days": [
-          "Friday"
+          "Friday",
+          "Saturday"
         ],
         "title": "Sangria Wine Cooler Special",
         "Description": "$6 Tall Glass or $10 Pitcher"
       },
       {
-        "id": "nobleroman-15",
+        "id": "nobleroman-12",
         "days": [
           "Saturday"
         ],
@@ -1085,23 +1067,15 @@
         "Description": "Selected topping added free to any pizza. Ask in-store for details."
       },
       {
-        "id": "nobleroman-16",
-        "days": [
-          "Saturday"
-        ],
-        "title": "Sangria Wine Cooler Special",
-        "Description": "$6 Tall Glass or $10 Pitcher"
-      },
-      {
-        "id": "nobleroman-17",
+        "id": "nobleroman-13",
         "days": [
           "Sunday"
         ],
         "title": "Sicilian Slider Day",
-        "Description": "Cheese or pepperoni. 4 for $5 | 8 for $10 | 12 for $15"
+        "Description": "Cheese or pepperoni. $1 each, 4 for $5 | 8 for $10 | 12 for $15"
       },
       {
-        "id": "nobleroman-18",
+        "id": "nobleroman-14",
         "days": [
           "Sunday"
         ],
@@ -1109,7 +1083,7 @@
         "Description": "Any 4 Draft Beers on tap $7"
       },
       {
-        "id": "nobleroman-19",
+        "id": "nobleroman-15",
         "days": [
           "Sunday"
         ],
@@ -1129,59 +1103,67 @@
       {
         "id": "hunterspub-1",
         "days": [
-          "Sunday",
+          "Sunday"
+        ],
+        "title": "All Ages Welcome",
+        "Description": "All ages are welcome at the establishment every Sunday."
+      },
+      {
+        "id": "hunterspub-2",
+        "days": [
           "Monday",
           "Tuesday",
           "Wednesday",
           "Thursday",
           "Friday",
-          "Saturday"
+          "Saturday",
+          "Sunday"
         ],
-        "title": "Trivia",
-        "Description": "Trivia is live on our TV everyday."
-      },
-      {
-        "id": "hunterspub-2",
-        "days": [
-          "Monday"
-        ],
-        "title": "Monday Chefs Choice",
-        "Description": "Chefs choice with $3.50 White Claw & High Noon."
+        "title": "Live Trivia",
+        "Description": "Trivia is broadcast live on our TVs every day."
       },
       {
         "id": "hunterspub-3",
         "days": [
-          "Tuesday"
+          "Monday"
         ],
-        "title": "Taco Tuesdays",
-        "Description": "Taco Tuesdays with $5 Classic Margarita's."
+        "title": "Monday Specials",
+        "Description": "Chef's Choice food special and $3.50 White Claw & High Noon drinks."
       },
       {
         "id": "hunterspub-4",
         "days": [
-          "Wednesday"
+          "Tuesday"
         ],
-        "title": "Wednesday Wings & Wine",
-        "Description": "$0.95 Traditional Wings 11am-5pm and $10 (9oz) House Wine."
+        "title": "Taco Tuesday",
+        "Description": "Taco specials and $5 Classic Margaritas."
       },
       {
         "id": "hunterspub-5",
         "days": [
-          "Thursday"
+          "Wednesday"
         ],
-        "title": "Thursday Meatloaf",
-        "Description": "Meatloaf w/ Mashed Potatoes and $14 Domestic Bucket."
+        "title": "Wednesday Specials",
+        "Description": "$0.95 Traditional Wings from 11am-5pm and $10 for a 9oz pour of House Wine."
       },
       {
         "id": "hunterspub-6",
         "days": [
-          "Friday"
+          "Thursday"
         ],
-        "title": "Friday Fish + Chips",
-        "Description": "Fish + Chips with $4 Play Hard Pints or Cans."
+        "title": "Thursday Specials",
+        "Description": "Meatloaf served with mashed potatoes and $14 Domestic Buckets."
       },
       {
         "id": "hunterspub-7",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Specials",
+        "Description": "Fish and Chips meal and $4 Play Hard Pints or Cans."
+      },
+      {
+        "id": "hunterspub-8",
         "days": [
           "Monday",
           "Tuesday",
@@ -1190,7 +1172,187 @@
           "Friday"
         ],
         "title": "Happy Hour",
-        "Description": "Happy Hour Monday - Friday 2pm - 5pm."
+        "Description": "Happy hour specials available from 2pm to 5pm."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Brick and Mortar Pub",
+    "logo": "logos/brickandmortarpub.jpg",
+    "isFeatured": false,
+    "address": "114 E. Main St., Delphi, IN 46923",
+    "phone": "765-201-7625",
+    "specials": [
+      {
+        "id": "brickandmo-1",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "First Responder Special",
+        "Description": "Half off sandwiches for our First Responders"
+      },
+      {
+        "id": "brickandmo-2",
+        "days": [
+          "Tuesday"
+        ],
+        "title": "Quesadilla Special",
+        "Description": "Half off chicken and cheese quesadilla"
+      },
+      {
+        "id": "brickandmo-3",
+        "days": [
+          "Wednesday"
+        ],
+        "title": "Wednesday Sandwich & Drink Night",
+        "Description": "$2 off all sandwiches on Wednesday nights, including our Bruschetta Chicken & Jack Chicken, $6 pints & $3 pints of Mich Ultra & Busch Light"
+      },
+      {
+        "id": "brickandmo-4",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Wings & Drinks",
+        "Description": "Half off wings & $3.00 domestic bottles, glasses of wine, and pints of Busch light. Dine in only."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "The Blue Moose",
+    "logo": "logos/blue_moose_logo.webp",
+    "isFeatured": false,
+    "address": "102 W. Main St., Delphi, IN 46923",
+    "phone": "765-201-7011",
+    "specials": [
+      {
+        "id": "thebluemoo-1",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Special Small 1 Topping Pizza",
+        "Description": "Small 1 topping pizza made with homemade family dough or thin crust."
+      },
+      {
+        "id": "thebluemoo-2",
+        "days": [
+          "Monday"
+        ],
+        "title": "Monday Special Small 1 Topping Pizza & Bread Sticks or Cinnamon Sticks (4)",
+        "Description": "Small 1 topping pizza and 4 bread sticks or 4 cinnamon sticks for $13.99."
+      },
+      {
+        "id": "thebluemoo-3",
+        "days": [
+          "Monday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "title": "3 Pint Special",
+        "Description": "3 pints of Chocolate Shoppe Ice Cream for $22.99."
+      },
+      {
+        "id": "thebluemoo-4",
+        "days": [
+          "Monday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "title": "3 Quart Special",
+        "Description": "3 quarts of Chocolate Shoppe Ice Cream for $35.99."
+      },
+      {
+        "id": "thebluemoo-5",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Special Large 2 Topping Pizza",
+        "Description": "Large 2 topping pizza made with homemade family dough or thin crust."
+      },
+      {
+        "id": "thebluemoo-6",
+        "days": [
+          "Thursday"
+        ],
+        "title": "Thursday Special Large 2 Topping Pizza & Bread Sticks or Cinnamon Sticks (4)",
+        "Description": "Large 2 topping pizza and 4 bread sticks or 4 cinnamon sticks for $19.99."
+      },
+      {
+        "id": "thebluemoo-7",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Special Large 2 Topping Pizza",
+        "Description": "Large 2 topping pizza made with homemade family dough or thin crust for $15.99."
+      },
+      {
+        "id": "thebluemoo-8",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Special Lg Pizza One Topping Pizza",
+        "Description": "Large 1 topping pizza made with homemade family dough or thin crust for $13.99."
+      },
+      {
+        "id": "thebluemoo-9",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Special 1 Topping Large Pizzas & Bread Sticks or Cinnamon Sticks (4)",
+        "Description": "1 topping large pizza and 4 bread sticks or 4 cinnamon sticks for $17.99."
+      },
+      {
+        "id": "thebluemoo-10",
+        "days": [
+          "Friday"
+        ],
+        "title": "Friday Special Large 2 Topping Pizza & Bread Sticks or Cinnamon Sticks (4)",
+        "Description": "Large 2 topping pizza and 4 bread sticks or 4 cinnamon sticks for $19.99."
+      },
+      {
+        "id": "thebluemoo-11",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Saturday Special Large 2 Topping Pizza",
+        "Description": "Large 2 topping pizza for $15.99."
+      },
+      {
+        "id": "thebluemoo-12",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Saturday Special 1 Topping Large Pizza & Small Moose Bread",
+        "Description": "Large 1 topping pizza and a small order of Moose Bread for $19.99."
+      },
+      {
+        "id": "thebluemoo-13",
+        "days": [
+          "Saturday"
+        ],
+        "title": "Saturday Special Large 2 Topping Pizza & Small Moose Bread",
+        "Description": "Large 2 topping pizza and a small order of Moose Bread for $21.99."
+      },
+      {
+        "id": "thebluemoo-14",
+        "days": [
+          "Sunday"
+        ],
+        "title": "Sunday Special Lg Pizza One Topping Pizza",
+        "Description": "Large 1 topping pizza for $13.99."
+      },
+      {
+        "id": "thebluemoo-15",
+        "days": [
+          "Sunday"
+        ],
+        "title": "Sunday Special 1 Topping Large Pizza & Bread Sticks or Cinnamon Sticks (4)",
+        "Description": "Large 1 topping pizza and 4 bread sticks or 4 cinnamon sticks for $17.99."
       }
     ]
   }
