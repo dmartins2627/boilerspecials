@@ -24,15 +24,6 @@
     "logo": "logos/walts.png",
     "address": "1012 Kalberer Rd, West Lafayette, IN 47906"
   },
-	{
-    "id": 4,
-    "name": "Boomerangs",
-    "url": "https://www.boomerangssocial.com/special",
-    "source_type": "static_html",
-    "logo": "logos/boomerangs.jpg",
-    "address": "352 East State Street, West Lafayette, IN 47906",
-    "phone": "765-269-7453"
-  },
     {
     "id": 5,
     "name": "Digby's Pub and Patio",
@@ -167,5 +158,23 @@
 	  "logo": "logos/blue_moose_logo.webp",
 	  "address": "102 W. Main St., Delphi, IN 46923",
 	  "phone": "765-201-7011"
+  },
+    {
+	  "id": 20,
+	  "name": "Jackson Street Pub",
+	  "url": "https://www.jacksonstreetpub.com/specials",
+	  "source_type": "static_html",
+	  "logo": "logos/jackson_street_pub_logo.webp",
+	  "address": "121 W. 3rd St., Brookston, IN 47923",
+	  "phone": "765-563-8345"
+  },
+    {
+	  "id": 21,
+	  "name": "El Charro",
+	  "url": "https://elcharrolafayette.online",
+	  "source_type": "dynamic_js",
+	  "logo": "logos/el_charro_logo.png",
+	  "address": "2413 Sagamore Pkwy S, Lafayette, IN 47905",
+	  "phone": "765-767-4533"
   }
 ]
